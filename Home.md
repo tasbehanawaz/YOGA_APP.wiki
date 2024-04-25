@@ -1,0 +1,60 @@
+# Yoga_App Project Wiki
+
+## Overview
+
+The Yoga_App is a complete project that aims to bring together our knowledge of database engineering, web development, and agile methodologies. The goal of this project is to apply the theoretical concepts we learned in our academic studies to create a practical and user-friendly application that encourages the practice of yoga through a dynamic and interactive platform.
+
+## Technical Specifications
+
+### Architecture
+
+The application is structured according to the Model-View-Controller (MVC) architectural pattern, ensuring separation of concerns and facilitating ease of maintenance and scalability. 
+
+- **Model**: Defines the data structure, encapsulated by a relational database managed using SQL. 
+- **View**: Presented through HTML and enhanced by CSS for a responsive and aesthetic user interface.
+- **Controller**: Consists of server-side scripting written in PHP, orchestrating the application logic and handling client-server interactions.
+
+### Front-End Technologies
+
+- **HTML5**: Serves as the backbone structure of the application, providing the semantic elements for content.
+- **CSS3**: Employs modern styling techniques including Flexbox and Grid systems to ensure a responsive design that adapts to various screen sizes and devices.
+- **JavaScript (ES6+)**: Enhances the user experience by adding interactivity to the web pages, employing AJAX for asynchronous data fetching, and manipulating the DOM to reflect real-time changes.
+
+### Back-End Technologies
+
+- **PHP 7+**: Utilized for server-side scripting, handling form submissions, user authentication, and data retrieval/manipulation operations with the database.
+- **MySQL**: Selected for the relational database management system, to store and query user data and yoga routines efficiently.
+
+### Development Principles
+
+- **Agile Development**: Adopted to allow for incremental and iterative development cycles, ensuring continuous integration and deployment (CI/CD), and fostering a flexible approach to changing requirements.
+- **Test-Driven Development (TDD)**: Employed to write tests before code implementation, ensuring that all features meet predefined specifications and maintain a high level of quality.
+- **Object-Oriented Programming (OOP)**: Applied throughout the PHP scripting to encapsulate data and promote reusability and modularity of code.
+
+### Design Methodologies
+
+- **Unified Modeling Language (UML)**: Utilized for initial system design and ongoing documentation, providing clear communication through standardized diagrams such as use-case, class, and sequence diagrams.
+- **Responsive Web Design (RWD)**: Ensures the application is accessible on any device, with CSS3 media queries to dynamically adjust the layout to the viewing environment.
+
+### Version Control
+
+- **Git**: Implemented for version control, with a repository hosting service like GitHub or Bitbucket to manage codebase changes, feature branches, and collaboration among development team members.
+
+### Security Measures
+
+- **Data Validation and Sanitisation**: Incorporated to protect against SQL injection and cross-site scripting (XSS) through rigorous backend validation and front-end sanitization.
+- **Secure Authentication**: Implemented using industry-standard protocols to ensure secure user logins and data privacy.
+
+## Project Roadmap
+
+1. **Requirements Analysis**: Gather and analyze end-user requirements.
+2. **System Design**: Use UML to design the system architecture and database schema.
+3. **Prototype Development**: Create an initial prototype using HTML, CSS, and JavaScript.
+4. **Back-End Integration**: Develop PHP scripts and integrate with MySQL database.
+5. **Testing**: Conduct rigorous unit, integration, and user acceptance testing (UAT).
+6. **Deployment**: Deploy the application on a web server with continuous integration setup.
+7. **Maintenance**: Ongoing maintenance, including bug fixes and feature updates.
+
+## Conclusion
+
+The Yoga_App is not only a testament to our academic growth but also a stepping stone toward our future careers in software engineering. By integrating complex server-side scripting with client-side dynamics, we've created an application that stands as a real-world embodiment of our technical prowess and commitment to software craftsmanship. 
