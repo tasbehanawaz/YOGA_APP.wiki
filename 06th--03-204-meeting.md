@@ -1,4 +1,4 @@
-Started at 12:30
+# Meeting - Started at 12:30
 
 Tas - set up a GitHub project using react 
 Sarah - Figma wireframes 
