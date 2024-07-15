@@ -39,7 +39,7 @@ So that I can have a personalised yoga practice tailored to my needs.
 
 ## User Story 3:  Adding New Yoga Poses. 
 
- - **As an** admin, I want to to be able to add new yoga poses to the databases, and keep up with current trends.
+ - **As an** admin, I want to be able to add new yoga poses to the databases, and keep up with current trends.
 
 **Conversation:** 
 
@@ -53,4 +53,24 @@ So that I can have a personalised yoga practice tailored to my needs.
 - The system validates the input to ensure completeness and correctness.
 - New poses are added to the database and immediately available to users.
 - The form and its processes must comply with WCAG 2.1 accessibility standards.
+
+
+## User Story 4: Ability to generate video
+
+- **As a** user I want to be able to generate video sequences of selected yoga poses, so that I can follow along with the poses and audio during my practice. For this user story, I want to create an end-to-end test which would give me confidence that my users would be able to navigate to this page by clicking the appropriate buttons.
+
+**Conversation:**
+User: “I often find it hard to remember the sequence of poses during my yoga practice. It would be helpful if I could generate a video that shows the poses with audio instructions.”
+Dev: “We could create a feature where users can select their desired poses, and then generate a video sequence with corresponding audio instructions for each pose.”
+
+**Testing/Acceptance Criteria:**
+
+Scenario: Generating a Video Sequence
+
+- Given the user is on the landing page,
+- When the user clicks on "Generate A Sequence,"
+- And the user clicks on "Butterfly,"
+- And the user clicks on "Cow,"
+- Then the user should see a video displaying the selected "Butterfly" and "Cow" poses with corresponding audio instructions.
+
 
