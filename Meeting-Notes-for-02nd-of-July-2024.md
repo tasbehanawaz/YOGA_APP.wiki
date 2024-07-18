@@ -45,4 +45,7 @@ Laura provided several suggestions and critical points for us to address in the 
 6. Implement asynchronous layering of information in the UI.
 7. Develop features to handle video controls like pause and skip to enhance user experience.
 
-The next meeting will be scheduled for next Tuesday to review the progress on these action items and discuss any additional feedback or obstacles encountered.
+The next meeting will be scheduled for next Tuesday to review the progress on these action items and discuss any additional feedback or obstacles encountered
+
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/f101cce1-f55f-4caa-ad46-e2a0e1e7b7aa">
+<img width="1000" alt="image" src="https://github.com/user-attachments/assets/61a64d84-3e1b-4e2f-8346-0aa0bb294c38">
