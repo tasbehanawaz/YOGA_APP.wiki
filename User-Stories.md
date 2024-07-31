@@ -60,8 +60,9 @@ So that I can have a personalised yoga practice tailored to my needs.
 - **As a** user I want to be able to generate video sequences of selected yoga poses, so that I can follow along with the poses and audio during my practice. For this user story, I want to create an end-to-end test which would give me confidence that my users would be able to navigate to this page by clicking the appropriate buttons.
 
 **Conversation:**
-User: “I often find it hard to remember the sequence of poses during my yoga practice. It would be helpful if I could generate a video that shows the poses with audio instructions.”
-Dev: “We could create a feature where users can select their desired poses, and then generate a video sequence with corresponding audio instructions for each pose.”
+- **User:** “I often find it hard to remember the sequence of poses during my yoga practice. It would be helpful if I could generate a video that shows the poses with audio instructions.”
+
+- **Dev:** “We could create a feature where users can select their desired poses, and then generate a video sequence with corresponding audio instructions for each pose.”
 
 **Testing/Acceptance Criteria:**
 
