@@ -78,8 +78,6 @@ Front-End Architectural Diagram
 Here’s a diagram representing the architecture of the front-end:
 
 
-
-
 ┌───────────────────────────────────────────────┐
 │               User Interface (UI)              │
 │ ┌─────────────────┐ ┌────────────────────────┐ │
