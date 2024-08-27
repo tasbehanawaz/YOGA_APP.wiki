@@ -35,10 +35,10 @@ Yoga API from GitHub: For dynamically fetching and displaying yoga poses, we int
 
 ### Libraries
 
-* Axios: Axios is used to make HTTP requests to fetch data from the Yoga API and other external resources, enabling real-time data fetching.
-* FFmpeg: FFmpeg is employed for any multimedia processing, such as video handling for the app.
-* Material Tailwind: This library was selected for UI components that combine the best of both Tailwind CSS and Material Design principles.
-* React: As the core framework for the front end, React manages state, routing, and dynamic rendering of yoga poses and routines.
+* **Axios**: Axios is used to make HTTP requests to fetch data from the Yoga API and other external resources, enabling real-time data fetching.
+* **FFmpeg**: FFmpeg is employed for any multimedia processing, such as video handling for the app.
+* **Material Tailwind**: This library was selected for UI components that combine the best of both Tailwind CSS and Material Design principles.
+* **React**: As the core framework for the front end, React manages state, routing, and dynamic rendering of yoga poses and routines.
 
 ### Development Principles
 
@@ -57,8 +57,16 @@ Yoga API from GitHub: For dynamically fetching and displaying yoga poses, we int
 
 ### Security Measures
 
-- **Data Validation and Sanitisation**: Incorporated to protect against SQL injection and cross-site scripting (XSS) through rigorous backend validation and front-end sanitization.
-- **Secure Authentication**: Implemented using industry-standard protocols to ensure secure user logins and data privacy.
+* **Data Validation and Sanitization**: Rigorous input validation prevents SQL injection and cross-site scripting (XSS).
+
+* **Secure Password Management**: Passwords are hashed using industry-standard encryption techniques (e.g., bcrypt).
+
+* **HTTPS**: The app enforces HTTPS for secure communication between the server and users.
+
+### Performance Optimization
+
+* **Caching Mechanisms**: Implementing caching techniques helps speed up the app, especially when retrieving yoga routines or loading static assets.
+* **Database Optimization**: Indexing and query optimization are employed to ensure the efficient retrieval of data from the MySQL database.
 
 ## Project Roadmap
 
