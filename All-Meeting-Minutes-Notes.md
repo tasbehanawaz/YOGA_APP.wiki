@@ -179,8 +179,7 @@ Laura Bocchi (Supervisor)
 
 The next meeting will be scheduled for next Tuesday to review the progress on these action items and discuss any additional feedback or obstacles encountered. The meeting was adjourned by Justice.
 
-image image
-
+![image](https://github.com/user-attachments/assets/d8e32d99-6f43-43bc-909a-0f5ef8cd87f0)
 
 
 ## Date: 06th of August 2024
