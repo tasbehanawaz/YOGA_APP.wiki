@@ -61,14 +61,14 @@ Jest test suite was used for testing the **`Categories`** component in a React a
    - 'render', 'screen', 'act', 'waitFor', 'fireEvent': Utility functions from the '@testing-library/react' library used for rendering components, querying the DOM, and simulating user interactions.
    - **`Categories`:** The React component being tested.
    - **`axios`:** The HTTP client used to make API requests, which is mocked in this test.
-   - `**MemoryRouter`:** A router component from `react-router-dom` used to handle in-app routing during the test.
+   - **`MemoryRouter`:** A router component from `react-router-dom` used to handle in-app routing during the test.
    - **`@testing-library/jest-dom`:** Provides additional DOM assertions for testing (e.g., 'toBeInTheDocument').
 
 2. **Mocking Axios:**
    - **'jest.mock('axios')':** Mocks the `axios` module, allowing you to simulate API responses without making real HTTP requests.
 
 3. **Environment Variable Setup:**
-   - '**jest.mock('dotenv', ...)'** and **`process.env.VITE_BACKEND_URL`:** Mocks and sets environment variables to simulate the backend URL during testing.
+   - **`jest.mock('dotenv', ...)`** and **`process.env.VITE_BACKEND_URL`:** Mocks and sets environment variables to simulate the backend URL during testing.
 
 4. **Mocking 'useNavigate':**
    - Mocks the **`useNavigate`** hook from **`react-router-dom`**, which is often used for navigation within React components.
@@ -77,7 +77,7 @@ Jest test suite was used for testing the **`Categories`** component in a React a
    - Wraps all tests related to the **`Categories`** component.
 
 6. **`beforeEach` Hook:**
-   - Resets the mocked `**axios.post`** function before each test to ensure tests run in isolation without side effects from previous tests.
+   - Resets the mocked **`axios.post`** function before each test to ensure tests run in isolation without side effects from previous tests.
 
 7. **Test Case ('test' block):**
    - **Purpose**: The test case simulates the user interaction of saving a yoga pose and checks that the correct API calls are made.
@@ -130,7 +130,7 @@ The PHPUnit test script `DBTest.php` is designed to validate the functionality o
   - If the connection is successful, a **`PDO`** object is returned, indicating that the database connection was correctly established.
 - **Assertion:** 
   - 'assertInstanceOf(PDO::class, $conn, `Expected a PDO instance for successful connection`);'
-  - This line asserts that `$conn` is an instance of **`PDO`**. If the assertion fails, the message 'Expected a PDO instance for successful connection' is displayed.
+  - This line asserts that **`$conn`** is an instance of **`PDO`**. If the assertion fails, the message 'Expected a PDO instance for successful connection' is displayed.
 
 ## **2. Test Case: 'testGetDbConnectionFailure'**
 - **Purpose:**
@@ -138,7 +138,7 @@ The PHPUnit test script `DBTest.php` is designed to validate the functionality o
 - **Implementation:**
   - The test manually constructs a Data Source Name (DSN) with incorrect credentials and attempts to create a new `PDO` connection.
   - A **`try-catch`** block is used to catch any `PDOException` that occurs if the connection fails, setting the connection variable ('$conn') to 'null'.
-  - The test then asserts that `$conn` is **`null`**, indicating that the connection attempt was unsuccessful.
+  - The test then asserts that **`$conn`** is **`null`**, indicating that the connection attempt was unsuccessful.
 - **Assertion:**
   - 'assertNull($conn, 'Expected null for failed connection');'
   - This line checks that '$conn' is 'null'. If the connection fails as expected, this assertion will pass.
