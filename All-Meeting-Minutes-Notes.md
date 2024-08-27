@@ -40,7 +40,7 @@ Feedback on what we have done.
 Our second meeting with Laura. Showing her what we have done and why we decided to go with PHP instead of React. Talking about the sequence options and saving. We talked about how we started creating the database: Creating the database using SQL. Hard-coded database into raptor.
 
 ### Feedback from Laura:
-Literature research,
+Literature research
 
 * What is the identity of the app,
 * Layering: Asynchronous for laying information: adding description over when you drag it. User Stories,
@@ -74,7 +74,7 @@ Agenda:
 ### Discussion about points to address with Laura before the next meeting:
 * Tasks for the upcoming week
 
-### Meeting Notes:
+### Meeting Notes
 
 ### Overview of Progress:
 
@@ -141,7 +141,7 @@ Laura Bocchi (Supervisor)
 * Review of progress since the first meeting.
 * Feedback and future tasks.
 
-## Meeting Notes
+### Meeting Notes
 
 ### Overview of Progress:
 
