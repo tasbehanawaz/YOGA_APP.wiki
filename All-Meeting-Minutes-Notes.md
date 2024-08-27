@@ -120,8 +120,7 @@ Sarah Peters
 * This is a quick group meeting to talk about what we will be During our upcoming group meeting, we will discuss our upcoming projects, distribute tasks, and outline the process for creating early deliverables. 
 * We will specifically address the research required for risk analysis, literature review, and planning for the early deliverables.
 
-Screenshot 2024-08-24 at 11 39 28 Screenshot 2024-08-24 at 11 41 00
-
+![image](https://github.com/user-attachments/assets/2c37cf84-6ef4-40b4-9f3f-be0626ea1fae)
 
 
 
