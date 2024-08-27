@@ -52,44 +52,44 @@ Cypress provides detailed logs, video recordings, and screenshots when a test fa
 * **Summary**: This test checks the save pose button functionality by simulating user interaction, verifying that the correct API calls are made, and ensuring that the poses are loaded correctly.
 
 ### Writing the Unit Test
-Jest test suite was used for testing the **`Categories`** component in a React application. It checks the functionality of the "Save Pose" button, ensuring that the button triggers the correct API calls when clicked.
+Jest test suite was used for testing the `Categories` component in a React application. It checks the functionality of the "Save Pose" button, ensuring that the button triggers the correct API calls when clicked.
 
 ## **Key Components:**
 
 1. **Imports:**
-   - **`React`:** The core library for building the React component.
+   - `React`: The core library for building the React component.
    - 'render', 'screen', 'act', 'waitFor', 'fireEvent': Utility functions from the '@testing-library/react' library used for rendering components, querying the DOM, and simulating user interactions.
-   - **`Categories`:** The React component being tested.
-   - **`axios`:** The HTTP client used to make API requests, which is mocked in this test.
-   - **`MemoryRouter`:** A router component from `react-router-dom` used to handle in-app routing during the test.
-   - **`@testing-library/jest-dom`:** Provides additional DOM assertions for testing (e.g., 'toBeInTheDocument').
+   - `Categories`: The React component being tested.
+   - `axios`: The HTTP client used to make API requests, which is mocked in this test.
+   - `MemoryRouter`: A router component from `react-router-dom` used to handle in-app routing during the test.
+   - `@testing-library/jest-dom`: Provides additional DOM assertions for testing (e.g., 'toBeInTheDocument').
 
 2. **Mocking Axios:**
-   - **'jest.mock('axios')':** Mocks the `axios` module, allowing you to simulate API responses without making real HTTP requests.
+   - `jest.mock('axios')`: Mocks the `axios` module, allowing you to simulate API responses without making real HTTP requests.
 
 3. **Environment Variable Setup:**
-   - **`jest.mock('dotenv', ...)`** and **`process.env.VITE_BACKEND_URL`:** Mocks and sets environment variables to simulate the backend URL during testing.
+   - `jest.mock('dotenv', ...)` and `process.env.VITE_BACKEND_URL`: Mocks and sets environment variables to simulate the backend URL during testing.
 
 4. **Mocking 'useNavigate':**
-   - Mocks the **`useNavigate`** hook from **`react-router-dom`**, which is often used for navigation within React components.
+   - Mocks the `useNavigate` hook from `react-router-dom`, which is often used for navigation within React components.
 
 5. **Test Suite ('describe' block):**
-   - Wraps all tests related to the **`Categories`** component.
+   - Wraps all tests related to the `Categories` component.
 
 6. **`beforeEach` Hook:**
-   - Resets the mocked **`axios.post`** function before each test to ensure tests run in isolation without side effects from previous tests.
+   - Resets the mocked `axios.post` function before each test to ensure tests run in isolation without side effects from previous tests.
 
 7. **Test Case ('test' block):**
    - **Purpose**: The test case simulates the user interaction of saving a yoga pose and checks that the correct API calls are made.
    - **Steps**:
-     1. **Mock Poses Fetching**: The first **`axios.post.mockResolvedValueOnce`** simulates fetching yoga poses and returns a mock response.
-     2. **Render the Component**: Uses 'act' and 'render' to render the `Categories` component within a **`MemoryRouter`**.
+     1. **Mock Poses Fetching**: The first `axios.post.mockResolvedValueOnce` simulates fetching yoga poses and returns a mock response.
+     2. **Render the Component**: Uses 'act' and 'render' to render the `Categories` component within a `MemoryRouter`.
      3. **Wait for Poses to Load**: Waits for the UI to display that poses have been fetched (verifies by checking for the text "Found 1 results").
      4. **Simulate Save Pose Click**: Finds the "Save Pose" button in the DOM and simulates a click.
      5. **Verify API Call**: Waits for the API call to be made and checks that it was called with the correct data (pose details) and headers.
 
 ## **Expected Outcome:**
-- The test ensures that when the "Save Pose" button is clicked, the **`Categories`** component correctly sends a POST request to the backend API with the appropriate data and headers. The test also verifies that the API is called twice: once for fetching poses and once for saving the selected pose.
+- The test ensures that when the "Save Pose" button is clicked, the `Categories` component correctly sends a POST request to the backend API with the appropriate data and headers. The test also verifies that the API is called twice: once for fetching poses and once for saving the selected pose.
 
 <img width="682" alt="Screenshot 2024-08-27 at 5 20 48 PM" src="https://github.com/user-attachments/assets/e871a30f-9e22-46ca-b44c-653009a183a2">
 
@@ -115,30 +115,30 @@ Jest test suite was used for testing the **`Categories`** component in a React a
 - The tests directory was created in backend folder to create and save the testing files.
 
 ## **Step 2: Create a Test File**
-- Each file with extension **`Test.php`** was created inside the tests folder.
+- Each file with extension `Test.php` was created inside the tests folder.
 
 ## **Step 3: Write Test Cases**
 ## **Writing test cases for db.php Script:**
 
-The PHPUnit test script `DBTest.php` is designed to validate the functionality of a database connection function (**`getDbConnection()`**) in a PHP application. The script includes two test cases:
+The PHPUnit test script `DBTest.php` is designed to validate the functionality of a database connection function (`getDbConnection()`) in a PHP application. The script includes two test cases:
 
 ## **1. Test Case: 'testGetDbConnectionSuccess'**
 - **Purpose:** 
-  - This test checks if the **`getDbConnection()`** function successfully establishes a connection to the database and returns a 'PDO' (PHP Data Object) instance.
+  - This test checks if the `getDbConnection()` function successfully establishes a connection to the database and returns a 'PDO' (PHP Data Object) instance.
 - **Implementation:**
-  - The function **'getDbConnection()'** is called, and the returned object is checked using the 'assertInstanceOf' method to ensure it is an instance of the 'PDO' class.
-  - If the connection is successful, a **`PDO`** object is returned, indicating that the database connection was correctly established.
+  - The function 'getDbConnection()' is called, and the returned object is checked using the 'assertInstanceOf' method to ensure it is an instance of the 'PDO' class.
+  - If the connection is successful, a `PDO` object is returned, indicating that the database connection was correctly established.
 - **Assertion:** 
   - 'assertInstanceOf(PDO::class, $conn, `Expected a PDO instance for successful connection`);'
-  - This line asserts that **`$conn`** is an instance of **`PDO`**. If the assertion fails, the message 'Expected a PDO instance for successful connection' is displayed.
+  - This line asserts that `$conn` is an instance of `PDO`. If the assertion fails, the message 'Expected a PDO instance for successful connection' is displayed.
 
 ## **2. Test Case: 'testGetDbConnectionFailure'**
 - **Purpose:**
   - This test simulates a failed database connection by providing incorrect database credentials and checks if the function correctly returns 'null' when the connection cannot be established.
 - **Implementation:**
   - The test manually constructs a Data Source Name (DSN) with incorrect credentials and attempts to create a new `PDO` connection.
-  - A **`try-catch`** block is used to catch any `PDOException` that occurs if the connection fails, setting the connection variable ('$conn') to 'null'.
-  - The test then asserts that **`$conn`** is **`null`**, indicating that the connection attempt was unsuccessful.
+  - A `try-catch` block is used to catch any `PDOException` that occurs if the connection fails, setting the connection variable ('$conn') to 'null'.
+  - The test then asserts that `$conn` is `null`, indicating that the connection attempt was unsuccessful.
 - **Assertion:**
   - 'assertNull($conn, 'Expected null for failed connection');'
   - This line checks that '$conn' is 'null'. If the connection fails as expected, this assertion will pass.
@@ -149,6 +149,6 @@ The PHPUnit test script `DBTest.php` is designed to validate the functionality o
 ## **Outcome:**
 - **Successful Execution:**
   - Both tests passed, indicating that the `getDbConnection()` function correctly handles both successful and unsuccessful connection scenarios.
-  - When run with PHPUnit (e.g., using **`vendor/bin/phpunit --bootstrap db.php tests/DbTest.php`**), the output would confirm that both tests ran successfully, with two assertions being checked.
+  - When run with PHPUnit (e.g., using `vendor/bin/phpunit --bootstrap db.php tests/DbTest.php`), the output would confirm that both tests ran successfully, with two assertions being checked.
 
 <img width="945" alt="Screenshot 2024-08-23 at 11 23 50 PM" src="https://github.com/user-attachments/assets/fc34ce7f-64fa-4e23-94ed-9b55183eae1d">
