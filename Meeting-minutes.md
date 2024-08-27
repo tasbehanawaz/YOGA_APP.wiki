@@ -15,11 +15,12 @@ Table of Contents
 
 
 
-Minutes of the meeting
+### Minutes of the meeting
 Date: 05th April 2024
 Time: 12:30 am
 Location: Teams Online
-Attendees:
+
+### Attendees:
 
 Tasbeha Nawaz
 Justice Unanka Eke
@@ -27,151 +28,178 @@ Sarah Peters
 Laura Bocchi - supervisor
 Agenda:
 
-An overview of what we had done after the first meeting.
+### An overview of what we had done after the first meeting:
 Critical review points from Laura: - 8th of May.
 Feedback on what we have done.
 Meeting Notes:
 
-An overview of what we had done after the first meeting:
+### An overview of what we had done after the first meeting:
 Our second meeting with Laura. Showing her what we have done and why we decided to go with PHP instead of React. Talking about the sequence options and saving. We talked about how we started creating the database: Creating the database using SQL. Hard-coded database into raptor.
 
-Feedback from Laura:
+### Feedback from Laura:
 Literature research,
 
-What is the identity of the app,
-Layering: Asynchronous for laying information: adding description over when you drag it. User Stories,
-Focus on your research on something nice but challenging.
-Adding API for other poses
-Using schema to transform other schemas
+* What is the identity of the app,
+* Layering: Asynchronous for laying information: adding description over when you drag it. User Stories,
+* Focus on your research on something nice but challenging.
+* Adding API for other poses
+* Using schema to transform other schemas
+
 Critical review points from Laura:
-Write individual
 
-A short documentary report about what you have learnt about your dissertation.
-Find a scientific paper using Google Scholar: Yoga Generation, yoga poses: always start with an abstract. {have a clue of how the paper is made, } Feel free to come up with the number of poses. You can use yoga open-source, it should be structured like an essay, not more than 2 pages long. - Use your own words
-Critique should be something you want to discuss; it could be both good and bad.
-Synthesis: Are there ways you want the paper or open source to be developed?
-A bit of argue, comment on the paper, personally
+* Write individual
+
+* A short documentary report about what you have learnt about your dissertation.
+* Find a scientific paper using Google Scholar: Yoga Generation, yoga poses: always start with an abstract. {have a clue of how the paper is made, } Feel free to come up with the number of poses. You can use yoga open-source, it should be structured like an essay, not more than 2 pages long. - Use your own words
+* Critique should be something you want to discuss; it could be both good and bad.
+* Synthesis: Are there ways you want the paper or open source to be developed?
+* A bit of argue, comment on the paper, personally
 
 
-Minutes of the Meeting
+## Minutes of the Meeting
 Date: 12th June 2024
 Time: 12:30 PM
 Location: In Person
-Attendees:
+
+### Attendees:
 
 Tasbeha Nawaz
 Justice Unanka Eke
 Sarah Peters
 Agenda:
 
-Discussion about points to address with Laura before the next meeting
+### Discussion about points to address with Laura before the next meeting:
 Tasks for the upcoming week
 Meeting Notes:
-Overview of Progress:
+
+### Overview of Progress:
 We agreed to have a pre-meeting to discuss topics covered in class with Laura and how we would approach them if we were tasked to create associated documents. We sought further information on:
 
-Ethics and Data Collection: As our project does not involve user data collection, do we need to address this formally?
-Survey Creation: This was suggested for gathering opinions from the yoga community to understand their preferences for a yoga app.
-YouTube API: We were unsure about utilizing YouTube for a video-based yoga sequence during development.
-Tasks for the upcoming weeks:
+### Ethics and Data Collection: As our project does not involve user data collection, do we need to address this formally?
 
-Sarah to set up her GitHub account
-Define the frontend structure
-Integration of frontend with the backend
-Design for logos and fonts
-Wireframe creation
-The meeting was adjourned by Sarah.
+### Survey Creation: This was suggested for gathering opinions from the yoga community to understand their preferences for a yoga app.
+
+### YouTube API: We were unsure about utilizing YouTube for a video-based yoga sequence during development.
+
+### Tasks for the upcoming weeks:
+
+* Sarah to set up her GitHub account
+* Define the frontend structure
+* Integration of frontend with the backend
+* Design for logos and fonts
+* Wireframe creation
+* The meeting was adjourned by Sarah.
 
 
 
-Minutes of the meeting
+## Minutes of the meeting
 Date: 21st of June 2024
 Time: 16:55pm
 Location: Teams Online
-Attendees:
+
+### Attendees:
 
 Tasbeha Nawaz
 Justice Unanka Eke
 Sarah Peters
-Agenda:
+
+### Agenda:
 
 Distribution of work
 Preparation for the early deliverable
 Meeting Notes:
 
-An overview of the meeting:
-This is a quick group meeting to talk about what we will be During our upcoming group meeting, we will discuss our upcoming projects, distribute tasks, and outline the process for creating early deliverables. We will specifically address the research required for risk analysis, literature review, and planning for the early deliverables.
+### An overview of the meeting:
+* This is a quick group meeting to talk about what we will be During our upcoming group meeting, we will discuss our upcoming projects, distribute tasks, and outline the process for creating early deliverables. 
+* We will specifically address the research required for risk analysis, literature review, and planning for the early deliverables.
 
 Screenshot 2024-08-24 at 11 39 28 Screenshot 2024-08-24 at 11 41 00
 
 
 
 
-Minutes of the Meeting
+## Minutes of the Meeting
 Date: 2nd of July 2024
 Time: 12:00 AM
 Location: Teams Online
-Attendees:
+
+### Attendees:
 Tasbeha Nawaz
 Justice Unanka Eke
 Sarah Peters
 Laura Bocchi (Supervisor)
-Agenda:
+
+###Agenda:
+
 Review of progress since the first meeting.
 Feedback and future tasks.
-Meeting Notes:
-Overview of Progress:
-We presented our progress to Laura, demonstrating our backend work using the FFMPEG framework. FFMPEG is a versatile media converter capable of handling various input sources, including live recordings, and converting them into numerous output formats. We showcased an example where our website generates video formats from images of poses, specifically at a resolution of 640x360 pixels.
 
-Feedback and Future Tasks:
+## Meeting Notes:
+
+* Overview of Progress:
+* We presented our progress to Laura, demonstrating our backend work using the FFMPEG framework.
+*  FFMPEG is a versatile media converter capable of handling various input sources, including live recordings, and converting them into numerous output formats. 
+* We showcased an example where our website generates video formats from images of poses, specifically at a resolution of 640x360 pixels.
+
+### Feedback and Future Tasks:
 Laura provided several suggestions and critical points for us to address in the coming weeks:
 
 Audio Integration: Laura recommended using the website [play.ht](https://play.ht/), which offers AI-generated voices. This tool can read the pose descriptions provided by the Yoga API we are currently using.
 
-Laura's opinion on improving the website:
+### Laura's opinion on improving the website:
 
-Integrate a soundtrack with the voiceover in the videos.
-Define the duration for each pose using the new library.
-Conduct planning, risk analysis, and a technology and literature review.
-Develop user stories for early deliverables.
-Layering Information: Implement asynchronous information layering, such as adding descriptions that appear on hover.
-Video Controls: Address limitations such as creating pause and skip functionalities to accommodate user availability.
-Action Items:
-Research and integrate AI-generated audio using play. ht.
-Add soundtracks to the videos alongside the AI-generated voice.
-Establish pose durations within the new library.
-Undertake comprehensive planning, risk analysis, and technology/literature review for the early deliverables due on the 5th of July.
-Create detailed user stories for early project deliverables.
-Implement asynchronous layering of information in the UI.
-Develop features to handle video controls like pause and skip to enhance user experience.
+* Integrate a soundtrack with the voiceover in the videos.
+* Define the duration for each pose using the new library.
+* Conduct planning, risk analysis, and a technology and literature review.
+* Develop user stories for early deliverables.
+* Layering Information: Implement asynchronous information layering, such as adding descriptions that appear on hover.
+* Video Controls: Address limitations such as creating pause and skip functionalities to accommodate user availability.
+
+### Action Items:
+* Research and integrate AI-generated audio using play. ht.
+* Add soundtracks to the videos alongside the AI-generated voice.
+
+* Establish pose durations within the new library.
+
+* Undertake comprehensive planning, risk analysis, and technology/literature review for the early deliverables due on the 5th of July.
+* Create detailed user stories for early project deliverables.
+
+* Implement asynchronous layering of information in the UI.
+
+* Develop features to handle video controls like pause and skip to enhance user experience.
+
 The next meeting will be scheduled for next Tuesday to review the progress on these action items and discuss any additional feedback or obstacles encountered. The meeting was adjourned by Justice.
 
 image image
 
 
-Minutes of the meeting
+## Minutes of the meeting
 Date: 06th of August 2024
 Time: 12:00 pm
 Location: Teams Online
-Attendees:
+
+### Attendees:
 
 Tasbeha Nawaz
 Justice Unanka Eke
 Sarah Peters
 Laura (Supervisor)
-Agenda of our Last Meeting:
+
+### Agenda of our Last Meeting:
 
 Challenges we are facing Meeting Notes:
-An overview of the meeting:
+
+### An overview of the meeting:
 Challenges we are currently facing in the meeting and how we could go about it.
 
-The audio synced when the user picked the amount of time. How would do that?  
-Allowing the user to specify a pose. How to solve: prevent the user. from not selecting a certain amount of time duration.
-The duration of a pose and the speech.
-Duration == duration of poses The login details.
+* The audio synced when the user picked the amount of time. How would do that?  
+* Allowing the user to specify a pose. How to solve: prevent the user. from not selecting a certain amount of time duration.
+* The duration of a pose and the speech.
+* Duration == duration of poses The login details.
+
 Screenshot 2024-08-24 at 11 56 44
 
-Minutes of the meeting
+## Minutes of the meeting
 Date: 12th of August 2024
 Time: 12:00pm
 Location: Teams Online
