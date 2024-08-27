@@ -147,3 +147,27 @@ Develop features to handle video controls like pause and skip to enhance user ex
 The next meeting will be scheduled for next Tuesday to review the progress on these action items and discuss any additional feedback or obstacles encountered. The meeting was adjourned by Justice.
 
 image image
+
+
+Minutes of the meeting
+Date: 06th of August 2024
+Time: 12:00 pm
+Location: Teams Online
+Attendees:
+
+Tasbeha Nawaz
+Justice Unanka Eke
+Sarah Peters
+Laura (Supervisor)
+Agenda of our Last Meeting:
+
+Challenges we are facing Meeting Notes:
+An overview of the meeting:
+Challenges we are currently facing in the meeting and how we could go about it.
+
+The audio synced when the user picked the amount of time. How would do that?  
+Allowing the user to specify a pose. How to solve: prevent the user. from not selecting a certain amount of time duration.
+The duration of a pose and the speech.
+Duration == duration of poses The login details.
+Screenshot 2024-08-24 at 11 56 44
+
