@@ -2,6 +2,7 @@ Yoga_App User Guide
 Welcome to the Yoga_App User Guide! This guide will walk you through the key features of the app, ensuring you can make the most of your yoga practice. Whether you're a guest trying out the app for the first time, or a registered user with full access, this guide covers everything you need to know.
 
 Table of Contents
+
 [Getting Started](https://github.com/tasbehanawaz/YOGA_APP/wiki/User-Documentation/_edit#getting-started)
 
 [Exploring the Generate Feature as a Guest](https://github.com/tasbehanawaz/YOGA_APP/wiki/User-Documentation/_edit#exploring-the-generate-feature-as-a-guest)
