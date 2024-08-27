@@ -88,6 +88,7 @@ FFmpeg Library: The FFmpeg library is used to create video sequences from the se
 
 8. Frontend-to-Backend Communication:
 The frontend interacts with the PHP backend by sending API requests (via Axios) and receiving data responses (such as yoga pose data, user progress, and generated videos).
+
 9. Session Management:
 Session Tokens: Once authenticated, session tokens or cookies are used to maintain the user’s session during their interactions.
 
