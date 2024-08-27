@@ -9,9 +9,9 @@ Table of Contents
 
 [Accessing Full Features as a Logged-In User](https://github.com/tasbehanawaz/YOGA_APP/wiki/User-Documentation/_edit#accessing-full-features-as-a-logged-in-user)
 
-[Creating Custom Yoga Sequences](https://github.com/tasbehanawaz/YOGA_APP/wiki/User-Documentation/_edit#creating-custom-yoga-sequences)
+[Creating Custom Yoga Sequences](https://github.com/tasbehanawaz/YOGA_APP/wiki/User-Documentation)
 
-[Saving Favorite Yoga Poses](https://github.com/tasbehanawaz/YOGA_APP/wiki/User-Documentation/_edit#saving-favorite-yoga-poses)
+[Saving Favorite Yoga Poses](https://github.com/tasbehanawaz/YOGA_APP/wiki/User-Documentation/favorite-yoga-poses)
 
 [Generating Yoga Videos](https://github.com/tasbehanawaz/YOGA_APP/wiki/User-Documentation/_edit#generating-yoga-videos)
 
