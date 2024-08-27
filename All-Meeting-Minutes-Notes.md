@@ -73,13 +73,14 @@ Tasks for the upcoming week
 Meeting Notes:
 
 ### Overview of Progress:
-We agreed to have a pre-meeting to discuss topics covered in class with Laura and how we would approach them if we were tasked to create associated documents. We sought further information on:
 
-### Ethics and Data Collection: As our project does not involve user data collection, do we need to address this formally?
+* We agreed to have a pre-meeting to discuss topics covered in class with Laura and how we would approach them if we were tasked to create associated documents. We sought further information on:
 
-### Survey Creation: This was suggested for gathering opinions from the yoga community to understand their preferences for a yoga app.
+* Ethics and Data Collection: As our project does not involve user data collection, do we need to address this formally?
 
-### YouTube API: We were unsure about utilizing YouTube for a video-based yoga sequence during development.
+* Survey Creation: This was suggested for gathering opinions from the yoga community to understand their preferences for a yoga app.
+
+* YouTube API: We were unsure about utilizing YouTube for a video-based yoga sequence during development.
 
 ### Tasks for the upcoming weeks:
 
