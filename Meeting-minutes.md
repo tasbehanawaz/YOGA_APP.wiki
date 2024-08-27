@@ -82,3 +82,26 @@ Design for logos and fonts
 Wireframe creation
 The meeting was adjourned by Sarah.
 
+
+
+Minutes of the meeting
+Date: 21st of June 2024
+Time: 16:55pm
+Location: Teams Online
+Attendees:
+
+Tasbeha Nawaz
+Justice Unanka Eke
+Sarah Peters
+Agenda:
+
+Distribution of work
+Preparation for the early deliverable
+Meeting Notes:
+
+An overview of the meeting:
+This is a quick group meeting to talk about what we will be During our upcoming group meeting, we will discuss our upcoming projects, distribute tasks, and outline the process for creating early deliverables. We will specifically address the research required for risk analysis, literature review, and planning for the early deliverables.
+
+Screenshot 2024-08-24 at 11 39 28 Screenshot 2024-08-24 at 11 41 00
+
+
