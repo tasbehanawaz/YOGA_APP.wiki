@@ -65,18 +65,27 @@ Components Breakdown:
 
 1. User Interaction:
 User Interaction: Users interact with the UI by performing actions like selecting poses, saving sequences, generating yoga videos, or viewing their profile. These interactions initiate API requests to the backend.
+
 2. Frontend (React):
 React App: The React frontend is responsible for rendering the user interface, handling navigation, and managing state. It sends GET or POST requests to the backend depending on the action being performed (e.g., retrieving yoga poses or saving progress).
+
 3. State Management (Redux or Context API):
 State Management: The global state of the application is handled using Redux or Context API, allowing data (like selected poses, user progress, and generated sequences) to be shared across components.
+
 4. Routing & Navigation:
 React Router: Manages transitions between different pages in the app, such as navigating from the home page to the generate page or the profile page.
+
 5. API Communication (Axios):
 Axios: Handles all HTTP requests to the backend. Depending on the user's action, Axios sends requests to the backend to fetch data (yoga poses, progress) or perform actions (save sequence, generate videos).
+
 6. Authentication (Firebase/Auth0):
 Authentication: For secure user login and session management, the frontend uses Firebase or Auth0 to handle user authentication and store tokens.
-7. Video Playback:
-Video Player: Integrates with services like YouTube or Vimeo to stream generated yoga videos.
+
+7. Video Generation Module:
+Video Generation: This service is responsible for generating yoga videos based on the selected or random poses. The backend sends the random or selected poses along with audio instructions to this module.
+
+FFmpeg Library: The FFmpeg library is used to create video sequences from the selected or random yoga poses. It adds the poses to video frames, combines them with audio instructions, and creates the final video.
+
 8. Frontend-to-Backend Communication:
 The frontend interacts with the PHP backend by sending API requests (via Axios) and receiving data responses (such as yoga pose data, user progress, and generated videos).
 9. Session Management:
