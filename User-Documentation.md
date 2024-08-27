@@ -3,7 +3,7 @@ Welcome to the Yoga_App User Guide! This guide will walk you through the key fea
 
 Table of Contents
 
-[Getting Started](https://github.com/tasbehanawaz/YOGA_APP/wiki/User-Documentation/_edit#getting-started)
+[Getting Started](https://github.com/tasbehanawaz/YOGA_APP/wiki/User-Documentation)
 
 [Exploring the Generate Feature as a Guest](https://github.com/tasbehanawaz/YOGA_APP/wiki/User-Documentation/_edit#exploring-the-generate-feature-as-a-guest)
 
