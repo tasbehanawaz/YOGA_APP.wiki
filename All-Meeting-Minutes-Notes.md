@@ -206,8 +206,7 @@ Challenges we are currently facing in the meeting and how we could go about it.
 * The duration of a pose and the speech.
 * Duration == duration of poses The login details.
 
-Screenshot 2024-08-24 at 11 56 44
-
+![image](https://github.com/user-attachments/assets/6dd7c61a-1f16-4be7-923f-fc168ff8a7f1)
 
 ## Date: 12th of August 2024
 Time: 12:00pm
