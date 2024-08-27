@@ -1,4 +1,4 @@
-# Yoga_App Project Wiki
+# Yoga_App Project 
 
 ## Overview
 
