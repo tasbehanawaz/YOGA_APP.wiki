@@ -1,4 +1,4 @@
-###**Backend Architecture**
+### **Backend Architecture**
 
 The backend architecture diagram outlines the structure and workflow of a Yoga application, focusing on how user interactions with the frontend (built in React) are handled by the backend (using PHP) and how data is managed and processed. Below is a detailed diagram and explanation of the components and their interactions:
 
