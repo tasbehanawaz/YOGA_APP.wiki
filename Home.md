@@ -23,7 +23,7 @@ The application follows the Model-View-Controller (MVC) architectural pattern to
 
 ### Back-End Technologies
 
-- **PHP 7+**: Utilized for server-side scripting, handling form submissions, user authentication, and data retrieval/manipulation operations with the database.
+- **PHP 7+**: Manages server-side scripting, user authentication, form submissions, and interactions with the database.
 - **MySQL**: Selected for the relational database management system, to store and query user data and yoga routines efficiently.
 
 ### Development Principles
