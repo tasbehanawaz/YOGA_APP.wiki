@@ -239,4 +239,4 @@ Laura (Supervisor)
 
 * Finally, we discussed distributing the Corpus writing responsibilities, including what to add and who would be responsible for each section. The meeting ended at 2:00 pm.
 
-Screenshot 2024-08-24 at 11 52 04
+![image](https://github.com/user-attachments/assets/102198e8-784c-4495-ab6a-7b73c176e710)
