@@ -36,9 +36,9 @@ Cypress provides detailed logs, video recordings, and screenshots when a test fa
 - **jest.setup.js:** 
   - This file was configured to properly to load environment variables and support Vite-React imports. It acts as a global setup for tests, ensuring consistent behavior across different test cases.
 - **babel.config.js:** 
-- This file allows to use the latest JavaScript features by automatically determining the necessary transformations and polyfills based on your target environment (e.g., Node.js, browsers).
-- This enables Babel to transform JSX syntax and other React-specific code into standard JavaScript that can be understood by the browser or Node.js.
-- **Purpose:** This babel.config.cjs configuration is set up to ensure that both modern JavaScript and React code are correctly compiled into a format that environment (Node.js or browsers) can execute. It omits any specific target environment, relying on default settings to apply appropriate transformations.
+  - This file allows to use the latest JavaScript features by automatically determining the necessary transformations and polyfills based on your target environment (e.g., Node.js, browsers).
+  - This enables Babel to transform JSX syntax and other React-specific code into standard JavaScript that can be understood by the browser or Node.js.
+  - **Purpose:** This babel.config.cjs configuration is set up to ensure that both modern JavaScript and React code are correctly compiled into a format that environment (Node.js or browsers) can execute. It omits any specific target environment, relying on default settings to apply appropriate transformations.
 
 **3. Dependency Management:**
 - **Installed Dependencies:** 
