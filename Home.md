@@ -53,7 +53,7 @@ Yoga API from GitHub: For dynamically fetching and displaying yoga poses, we int
 
 ### Version Control
 
-- **Git**: Implemented for version control, with a repository hosting service like GitHub or Bitbucket to manage codebase changes, feature branches, and collaboration among development team members.
+- **Git**: Implemented for version control, with a repository hosting service like GitHub, featuring branches, and collaboration among development team members.
 
 ### Security Measures
 
@@ -85,10 +85,13 @@ Users can provide feedback through built-in forms, report bugs, and request new 
 2. **System Design**: Use UML to design the system architecture and database schema.
 3. **Prototype Development**: Create an initial prototype using HTML, CSS, and JavaScript.
 4. **Back-End Integration**: Develop PHP scripts and integrate with MySQL database.
-5. **Testing**: Conduct rigorous unit, integration, and user acceptance testing (UAT).
-6. **Deployment**: Deploy the application on a web server with continuous integration setup.
+5. **Testing**: Conduct rigorous unit, integration, component and user acceptance testing (UAT).
+6. **Deployment**: Deploy the application on a web server with a continuous integration setup.
 7. **Maintenance**: Ongoing maintenance, including bug fixes and feature updates.
 
 ## Conclusion
 
 The Yoga_App is not only a testament to our academic growth but also a stepping stone toward our future careers in software engineering. By integrating complex server-side scripting with client-side dynamics, we've created an application that stands as a real-world embodiment of our technical prowess and commitment to software craftsmanship. 
+
+
+<img width="1743" alt="image" src="https://github.com/user-attachments/assets/a7cf00bc-71cf-4de1-993d-b55e9fb36508">
