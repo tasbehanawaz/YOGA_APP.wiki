@@ -98,7 +98,7 @@ Agenda:
 
 
 
-### Date: 21st of June 2024
+## Date: 21st of June 2024
 Time: 16:55pm
 Location: Teams Online
 
@@ -126,7 +126,7 @@ Screenshot 2024-08-24 at 11 39 28 Screenshot 2024-08-24 at 11 41 00
 
 
 
-### Date: 2nd of July 2024
+## Date: 2nd of July 2024
 Time: 12:00 AM
 Location: Teams Online
 
