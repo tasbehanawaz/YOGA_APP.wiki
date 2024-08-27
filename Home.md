@@ -68,6 +68,17 @@ Yoga API from GitHub: For dynamically fetching and displaying yoga poses, we int
 * **Caching Mechanisms**: Implementing caching techniques helps speed up the app, especially when retrieving yoga routines or loading static assets.
 * **Database Optimization**: Indexing and query optimization are employed to ensure the efficient retrieval of data from the MySQL database.
 
+### User Guide and Tutorials
+
+A dedicated User Guide is available, offering step-by-step instructions on how to:
+
+* Set up and personalize user profiles.
+* Explore yoga routines or build custom sequences.
+* Track progress and view personalized recommendations.
+
+### Feedback and Support
+Users can provide feedback through built-in forms, report bugs, and request new features directly via GitHub issues or email support.
+
 ## Project Roadmap
 
 1. **Requirements Analysis**: Gather and analyze end-user requirements.
