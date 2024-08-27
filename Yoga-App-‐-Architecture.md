@@ -4,7 +4,7 @@ Backend Architecture
 
 Frontend Architecture
 
-Front-End Architecture
+
 Overview
 The front-end of the Yoga App is designed to deliver an intuitive and engaging experience for both guest and logged-in users. The architecture allows users to explore yoga poses, generate custom sequences, track their progress, and stream yoga videos.
 
@@ -77,8 +77,9 @@ Response Handling: Data fetched from the back-end updates the UI, such as displa
 Front-End Architectural Diagram
 Here’s a diagram representing the architecture of the front-end:
 
-scss
-Copy code
+
+
+
 ┌───────────────────────────────────────────────┐
 │               User Interface (UI)              │
 │ ┌─────────────────┐ ┌────────────────────────┐ │
@@ -115,6 +116,7 @@ Copy code
 │ │ (YouTube/Vimeo)│ │ (FCM)                  ││
 │ └───────────────┘ └─────────────────────────┘│
 └───────────────────────────────────────────────┘
+
 
 
 Conclusion
