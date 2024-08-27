@@ -171,3 +171,27 @@ The duration of a pose and the speech.
 Duration == duration of poses The login details.
 Screenshot 2024-08-24 at 11 56 44
 
+Minutes of the meeting
+Date: 12th of August 2024
+Time: 12:00pm
+Location: Teams Online
+Attendees:
+
+Tasbeha Nawaz
+Justice Unanka Eke
+Sarah Peters
+Laura (Supervisor)
+Agenda of our Last Meeting:
+
+Final suggestion
+Corpus
+Meeting Notes:
+
+An overview of the meeting:
+During the meeting, we discussed the recent feature added to the Yoga App called the filter. However, due to its design, we were asked to recreate it and add filter options that complement the filter, such as focus area, difficulty level, and a timer for the video.
+
+We also discussed the dissertation, specifically how to structure the table of contents and what to include in each chapter.
+
+Finally, we discussed distributing the Corpus writing responsibilities, including what to add and who would be responsible for each section. The meeting ended at 2:00 pm.
+
+Screenshot 2024-08-24 at 11 52 04
