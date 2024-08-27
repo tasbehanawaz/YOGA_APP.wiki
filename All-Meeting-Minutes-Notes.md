@@ -182,6 +182,9 @@ The next meeting will be scheduled for next Tuesday to review the progress on th
 ![image](https://github.com/user-attachments/assets/d8e32d99-6f43-43bc-909a-0f5ef8cd87f0)
 
 
+![image](https://github.com/user-attachments/assets/25b4a397-b0d2-4503-8553-47be0763783d)
+
+
 ## Date: 06th of August 2024
 Time: 12:00 pm
 Location: Teams Online
