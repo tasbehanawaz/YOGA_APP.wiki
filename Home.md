@@ -2,17 +2,18 @@
 
 ## Overview
 
-The Yoga_App is a complete project that aims to bring together our knowledge of database engineering, web development, and agile methodologies. The goal of this project is to apply the theoretical concepts we learned in our academic studies to create a practical and user-friendly application that encourages the practice of yoga through a dynamic and interactive platform.
+The Yoga_App is a comprehensive project designed to apply our knowledge of database engineering, web development, and agile methodologies. The project aims to create a practical, user-friendly application that encourages the practice of yoga through a dynamic and interactive platform. By integrating front-end, back-end, and security considerations, this app stands as a testament to our academic growth and readiness for real-world challenges.
+
 
 ## Technical Specifications
 
 ### Architecture
 
-The application is structured according to the Model-View-Controller (MVC) architectural pattern, ensuring separation of concerns and facilitating ease of maintenance and scalability. 
+The application follows the Model-View-Controller (MVC) architectural pattern to separate concerns, ensuring easier maintenance, scalability, and clearer communication between different layers of the app.
 
-- **Model**: Defines the data structure, encapsulated by a relational database managed using SQL. 
-- **View**: Presented through HTML and enhanced by CSS for a responsive and aesthetic user interface.
-- **Controller**: Consists of server-side scripting written in PHP, orchestrating the application logic and handling client-server interactions.
+- **Model**:  Defines the data structure using a relational database managed via SQL.
+- **View**:  Implemented through HTML5 and styled with CSS3 for an aesthetic and responsive user interface.
+- **Controller**: Built using PHP for server-side logic, managing client-server interactions.
 
 ### Front-End Technologies
 
