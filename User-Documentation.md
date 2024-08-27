@@ -23,7 +23,8 @@ Table of Contents
 
 [Filtering Yoga Poses](https://github.com/tasbehanawaz/YOGA_APP/wiki/User-Documentation/_edit#filtering-yoga-poses)
 
-1. Getting Started
+## 1. Getting Started
+
 When you first visit Yoga_App, you'll land on the Home Page, where you can explore the app's features. Users can try out a limited version of the app before signing up or logging in.
 
 * Guest Users: You can try the Generate feature to create a yoga sequence, but saving sequences and videos requires registration.
@@ -38,10 +39,12 @@ Generate
 Saved (Logged-in only)
 Profile (Logged-in only)
 
-2. Exploring the Generate Feature as a Guest
+## 2. Exploring the Generate Feature as a Guest
+
 As a guest user, you can try out the Generate feature on the home page to see how Yoga_App works before signing up. Here’s how to use it:
 
-How It Works:
+### How It Works:
+
 * Go to the Generate Section: Click on the Generate tab in the navigation bar.
 
 * Select Poses: Browse through the yoga poses provided. You can select a few poses to create a sequence.
@@ -54,17 +57,17 @@ How It Works:
 Example Prompt:
 “Liked this sequence? Sign up now to save and track your progress!”
 
-3. Accessing Full Features as a Logged-In User
+## 3. Accessing Full Features as a Logged-In User
 Once you’ve signed up or logged in, you’ll gain full access to the following additional features:
 
 * Saved Poses and Videos: Access and manage all your saved yoga poses and generated videos.
 
 * Profile: Track your progress and view detailed activity statistics.
 
-4. Creating Custom Yoga Sequences
+## 4. Creating Custom Yoga Sequences
 Creating a custom yoga sequence allows you to tailor a yoga session to your personal needs. This feature is available for both guests and logged-in users, though saving the sequence requires login.
 
-Steps to Create a Custom Sequence:
+### Steps to Create a Custom Sequence:
 
 * Go to the Generate Page: From the navigation bar, click on the Generate tab.
 
@@ -75,11 +78,11 @@ Steps to Create a Custom Sequence:
 
 * Save the Sequence (Logged-in Users Only): Logged-in users can name and save the sequence for future use. Guest users will be prompted to sign up to save the sequence.
 
-5. Saving Favorite Yoga Poses
+## 5. Saving Favorite Yoga Poses
 
 * As a logged-in user, you can save your favorite poses for quick access. Here’s how to do it:
 
-* Steps to Save Poses:
+### Steps to Save Poses:
 * Browse Poses: Navigate to the Categories section.
 
 * Save a Pose: Click the Save Pose button under any pose to add it to your favorites list.
@@ -87,11 +90,11 @@ Steps to Create a Custom Sequence:
 
 * Access Saved Poses: Go to the Saved tab in the navigation bar to view all your saved poses.
 
-6. Generating Yoga Videos
+## 6. Generating Yoga Videos
 
 * Logged-in users can generate video sequences from their selected poses. This feature allows you to follow along with the sequence using video and audio instructions.
 
-* Steps to Generate a Video:
+### Steps to Generate a Video:
 * Select Poses: Go to the Generate section and choose poses for your video sequence.
 
 * Generate the Video: Once you’ve selected your poses, click Generate Video.
@@ -99,45 +102,46 @@ Steps to Create a Custom Sequence:
 
 * Play and Save: Logged-in users can save the video for future use or play it directly from the app.
 
-7. Tracking Your Yoga Practice
+## 7. Tracking Your Yoga Practice
 
 * Yoga_App helps you stay consistent and motivated by tracking your yoga sessions.
 
-* Steps to Track Your Progress:
+### Steps to Track Your Progress:
+
 * Log Sessions: After completing a session, log your progress in the Profile section.
 
 * View Your Stats: Navigate to your Profile to view your activity history, including the number of sessions completed, time spent, and poses practiced.
 
 
-8. Searching for Yoga Poses
+## 8. Searching for Yoga Poses
 
 * Searching for specific poses by name is easy with Yoga_App’s search functionality.
 
-* Steps to Search for Poses:
+### Steps to Search for Poses:
 * Go to Categories: Navigate to the Categories page from the navigation bar.
 
 * Use the Search Bar: Enter the name of the pose you’re looking for in the search bar. Suggestions will appear as you type.
 
 
-9. Navigation and Accessibility
+## 9. Navigation and Accessibility
 
 * Yoga_App is designed to be easy to navigate and fully accessible for all users.
 
-Key Features:
+### Key Features:
 
 * Navigation Bar: Access to key sections of the app is always available at the top of the screen, including Home, Categories, Generate, Saved (logged-in users), and Profile (logged-in users).
 
 * Accessibility: The app supports keyboard navigation and is designed with high-contrast text for easy readability.
 
-10. Filtering Yoga Poses
+## 10. Filtering Yoga Poses
 
 * To make it easier to find the right poses, Yoga_App provides advanced filtering options based on difficulty level, focus area, and age range.
 
-Steps to Filter Poses:
+### Steps to Filter Poses:
 
 * Go to the Generate Page: Click on Generate from the navigation bar.
 
-Use the Filter Options: On the right-hand side, you’ll see filter options for:
+### Use the Filter Options: On the right-hand side, you’ll see filter options for:
 
 * Age Range
 
@@ -145,7 +149,7 @@ Use the Filter Options: On the right-hand side, you’ll see filter options for:
 
 * Focus Area (Core, Flexibility, Balance, Strength)
 
-Apply Filters: 
+### Apply Filters: 
 
 * Select the desired filters and click Apply Filters to see the filtered poses. 
 
