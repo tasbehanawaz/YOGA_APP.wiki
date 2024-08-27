@@ -17,14 +17,28 @@ The application follows the Model-View-Controller (MVC) architectural pattern to
 
 ### Front-End Technologies
 
+- **Wireframe Design**:
+Figma: Figma was used to design the initial wireframes and user interfaces. Its collaborative nature made it easy for the team to work in real-time, iterating on designs. This helped visualize the app's layout and user flow, ensuring a user-friendly design before we started the development process.
 - **HTML5**: Serves as the backbone structure of the application, providing the semantic elements for content.
 - **CSS3**: Employs modern styling techniques including Flexbox and Grid systems to ensure a responsive design that adapts to various screen sizes and devices.
 - **JavaScript (ES6+)**: Enhances the user experience by adding interactivity to the web pages, employing AJAX for asynchronous data fetching, and manipulating the DOM to reflect real-time changes.
 
 ### Back-End Technologies
 
-- **PHP 7+**: Manages server-side scripting, user authentication, form submissions, and interactions with the database.
+- **PHP 7+**: Manages server-side scripting, user authentication, form submissions, and interactions with the database.PHP was chosen for the back-end development due to its compatibility with various databases and seamless integration with front-end technologies. Its extensive ecosystem and frameworks like Laravel offer powerful tools for building robust, scalable backend systems.
+
 - **MySQL**: Selected for the relational database management system, to store and query user data and yoga routines efficiently.
+
+### API Integration
+
+Yoga API from GitHub: For dynamically fetching and displaying yoga poses, we integrated a Yoga API found on GitHub. This API provides yoga categories and poses, along with images in SVG and PNG formats. Utilizing this API ensures that our content remains up-to-date and visually appealing.
+
+### Libraries
+
+* Axios: Axios is used to make HTTP requests to fetch data from the Yoga API and other external resources, enabling real-time data fetching.
+* FFmpeg: FFmpeg is employed for any multimedia processing, such as video handling for the app.
+* Material Tailwind: This library was selected for UI components that combine the best of both Tailwind CSS and Material Design principles.
+* React: As the core framework for the front end, React manages state, routing, and dynamic rendering of yoga poses and routines.
 
 ### Development Principles
 
