@@ -56,7 +56,7 @@ The backend architecture diagram outlines the structure and workflow of a Yoga a
 
 
 
-Frontend Architecture
+## Frontend Architecture
 
 
 Overview
@@ -128,50 +128,12 @@ User Interaction: Users interact with components like the Generate Page, Profile
 State Management: The application’s global state is updated via Redux or Context API, ensuring consistent data flow across the app.
 API Requests: Axios handles requests to the back-end for data like yoga poses and user progress.
 Response Handling: Data fetched from the back-end updates the UI, such as displaying user progress on the Profile Page.
-Front-End Architectural Diagram
+
+### Front-End Architectural Diagram
+
 Here’s a diagram representing the architecture of the front-end:
 
 
-┌───────────────────────────────────────────────┐
-│               User Interface (UI)              │
-│ ┌─────────────────┐ ┌────────────────────────┐ │
-│ │ Home Page       │ │ Profile Page (Progress)│ │
-│ │ (Guest/Logged)  │ │ (Logged-in Users)      │ │
-│ └─────────────────┘ └────────────────────────┘ │
-│ ┌─────────────────┐ ┌────────────────────────┐ │
-│ │ Generate Page    │ │ Video Player Component │ │
-│ │ (Pose Filters)   │ │                        │ │
-│ └─────────────────┘ └────────────────────────┘ │
-└───────────────────────────────────────────────┘
-                     ▲
-                     │
-┌────────────────────┴─────────────────────────┐
-│           Application Logic Layer             │
-│ ┌────────────────┐  ┌───────────────────────┐│
-│ │ State Mgmt     │  │ Routing/Navigation    ││
-│ │ (Redux/Context)│  │ (React Router/Navig.) ││
-│ └────────────────┘  └───────────────────────┘│
-│ ┌────────────────────┐  ┌───────────────────┐│
-│ │ Error Handling/Forms│  │ Custom Hooks      ││
-│ └────────────────────┘  └───────────────────┘│
-└───────────────────────────────────────────────┘
-                     ▲
-                     │
-┌────────────────────┴─────────────────────────┐
-│        Data Access & Service Layer            │
-│ ┌───────────────┐ ┌─────────────────────────┐│
-│ │ API Requests  │ │ Authentication Service  ││
-│ │ (Axios)       │ │ (Firebase/Auth0)         ││
-│ └───────────────┘ └─────────────────────────┘│
-│ ┌───────────────┐ ┌─────────────────────────┐│
-│ │ Video Service │ │ Push Notifications      ││
-│ │ (YouTube/Vimeo)│ │ (FCM)                  ││
-│ └───────────────┘ └─────────────────────────┘│
-└───────────────────────────────────────────────┘
-
-
-
-Conclusion
 The Yoga App front-end is structured to provide a user-friendly experience that caters to both guest and logged-in users. Guests can explore yoga poses and create sequences, while logged-in users have access to additional features like saving sequences, tracking progress, and generating yoga videos. The modular architecture ensures scalability and maintainability, supporting future feature enhancements.
 
 The backend architecture ensures a robust flow of data between the frontend and backend, enabling a smooth user experience in interacting with the Yoga application. The backend handles all the heavy lifting, such as data processing, API interactions, and database management, while the frontend provides an interactive interface for users to engage with the application. The modular design with distinct services like video generation and data storage ensures scalability and maintainability of the application.
