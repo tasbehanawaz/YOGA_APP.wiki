@@ -8,9 +8,9 @@ The application's frontend was deployed on Netlify, a platform known for its eas
 **Initial Backend Deployment on Heroku**:
 The backend was initially deployed on Heroku, a cloud platform that simplifies the deployment and management of applications.
 - Source Code Management: Similar to the frontend, the backend code was managed in a Git repository.
-- Heroku Deployment: Using the Heroku CLI, the backend was deployed by pushing code to the Heroku platform. Heroku automated the provisioning of infrastructure, managed environment variables, and handled API requests from the frontend.
+- Heroku Deployment: Using the Heroku CLI, the backend was deployed by pushing code to the Heroku platform. Heroku automated the provisioning of infrastructure, managed environment variables, and handled API requests from the front end.
 
-Limitations: Due to the database being saved on the University Raptor and Heroku not connecting to VPN, the database wasn't connecting to Heroku and was experiencing timeouts due to the time delay from the local backend.
+Limitations: Due to the database being saved on the University Raptor and Heroku not connecting to the VPN, the database wasn't connecting to Heroku and was experiencing timeouts due to the time delay from the local backend.
 
 **Transition and Final Backend Deployment on Google Cloud**:
 To overcome the limitations of Heroku, the backend was migrated to Google Cloud, which offers more robust infrastructure and scalability options.
@@ -20,6 +20,8 @@ To overcome the limitations of Heroku, the backend was migrated to Google Cloud,
 **SQL Database Migration**:
 In conjunction with the backend migration, the SQL database, initially hosted on Kent Raptor was also migrated to Google Cloud.
 - Google Cloud SQL: During the migration, the database was moved to Google Cloud SQL, a fully managed relational database service. This migration provided better integration with the backend on Google Cloud and allowed for greater scalability, performance tuning, and disaster recovery options. Additionally, Google Cloud provides logs of API calls from the backend and offers a free trial with £234 credits.
+
+<a href="https://yogaposesapp.netlify.app/">Yoga App Website</a>
 
 
 <img width="734" alt="diagram of the deployment" src="https://github.com/user-attachments/assets/cccc8db2-362f-4078-8404-4885ea82b64f">
