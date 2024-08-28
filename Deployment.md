@@ -23,9 +23,25 @@ In conjunction with the backend migration, the SQL database, initially hosted on
 
 <a href="https://yogaposesapp.netlify.app/">Yoga App Website</a>
 
+<figure style="display: inline-block; margin-right: 10px; margin-bottom: 20px;">
+    <img src="https://github.com/user-attachments/assets/cccc8db2-362f-4078-8404-4885ea82b64f" alt="diagram of the deployment" width="450">
+    <figcaption>Diagram of the deployment</figcaption>
+</figure>
 
-<img width="734" alt="diagram of the deployment" src="https://github.com/user-attachments/assets/cccc8db2-362f-4078-8404-4885ea82b64f">
-<img width="1533" alt="Google Cloud logs" src="https://github.com/user-attachments/assets/8243d694-ecde-4696-b3b9-235d16f3b616">
-<img width="1377" alt="deployment on Netlify" src="https://github.com/user-attachments/assets/80c5b769-0e8e-4145-862a-47ab8d13897f">
+<figure style="display: inline-block; margin-right: 10px; margin-bottom: 20px;">
+    <img src="https://github.com/user-attachments/assets/8243d694-ecde-4696-b3b9-235d16f3b616" alt="Google Cloud logs" width="450">
+    <figcaption>Google Cloud logs</figcaption>
+</figure>
+
+<figure style="display: inline-block; margin-right: 10px; margin-bottom: 20px;">
+    <img src="https://github.com/user-attachments/assets/80c5b769-0e8e-4145-862a-47ab8d13897f" alt="deployment on Netlify" width="450">
+    <figcaption>Deployment on Netlify</figcaption>
+</figure>
+
+<figure style="display: inline-block; margin-right: 10px; margin-bottom: 20px;">
+    <img src="https://github.com/user-attachments/assets/7c244893-1c1f-4bb0-bede-c4df35c25e11" alt="Yoga App Google Cloud Overview" width="450">
+    <figcaption>Yoga App Google Cloud Overview</figcaption>
+</figure>
+
 
 
