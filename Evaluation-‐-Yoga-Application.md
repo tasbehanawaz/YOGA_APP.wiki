@@ -14,6 +14,6 @@ The database is currently the dragon on the raptor, which can be changed to othe
 Several challenges were also faced like the time constraints to build the application, debugging the application, resolving the errors encountered during the development cycle like the code errors, branch conflicts and merging, losing commits because of code changes and pull or push process. This required extensive code review and manually solving all the errors and conflicts and ensure smooth branch merging and updating. Proper error handling statements in code were introduced across the application both the frontend and backend to capture and print the possible errors to identify and resolve those errors. 
 
 
-**Conclusion**
+### **Conclusion**
 
 Overall, it was a fun developing the application.
