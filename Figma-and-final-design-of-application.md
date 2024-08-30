@@ -3,6 +3,9 @@
 
 * This document provides an overview of the app's development stages, from initial Figma designs to the Beta website, and the final polished product.
 
+Figma link - 
+https://www.figma.com/design/9HzH3eTgyTRjohmbPQJvKO/Yoga-Wireframes?node-id=0-1&t=CaRHADQVoBje24Xl-1
+
 ## Development Timeline
 
 ### Project Milestones
