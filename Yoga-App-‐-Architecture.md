@@ -65,6 +65,26 @@ The frontend is the user-facing part of the Yoga App. It is built using React, m
 ### Frontend Architectural Diagram
 
 
+
+### Frontend Architecture Based on Technologies Used
+
+```mermaid
+graph TD;
+    A[User Interface] -->|Interacts with| B[React JS];
+    B -->|Manages| C[State];
+    B -->|Renders| D[Components];
+    D -->|Styled by| E[Tailwind CSS];
+    B -->|Fetches Data via| F[Axios];
+    F -->|Integrates with| G[Yoga API];
+    C -->|Handles| H[User Actions];
+    F -->|Interacts with| I[Backend API];
+    I -->|Processes Requests in| J[PHP];
+    J -->|Queries| K[MySQL Database];
+    I -->|Returns Data to| B;
+
+```
+
+
 Components Breakdown:
 
 1. User Interaction:
@@ -96,8 +116,20 @@ The frontend interacts with the PHP backend by sending API requests (via Axios) 
 9. Session Management:
 Session Tokens: Once authenticated, session tokens or cookies are used to maintain the user’s session during their interactions.
 
+### Video Generation Module
 
+```mermaid
+graph TD;
+    subgraph Video_Generation
+        Q[Video Generation Module] -->|Interacts with| V[FFmpeg Library]
+        V -->|Generates| W[Yoga Videos]
+    end
 
+    subgraph Backend_Communication
+        R[Backend PHP] -->|Processes API Requests| Q
+        R -->|Returns Data to| G[Frontend React]
+    end
+```
 
 The backend architecture ensures a robust flow of data between the frontend and backend, enabling a smooth user experience in interacting with the Yoga application. The backend handles all the heavy lifting, such as data processing, API interactions, and database management, while the frontend provides an interactive interface for users to engage with the application. The modular design with distinct services like video generation and data storage ensures scalability and maintainability of the application.
 
