@@ -15,7 +15,7 @@ https://www.figma.com/design/9HzH3eTgyTRjohmbPQJvKO/Yoga-Wireframes?node-id=0-1&
 **Beta Release (Q2 2024):** Following the Figma designs, the beta version of the Yoga App was developed and made available for internal testing. During this phase, the primary focus was on ensuring the core functionalities and logic were working as intended. While the design at this stage did not meet the visual standards we had set, it was a necessary step to prioritize the app's functionality. The app was not publicly launched but was accessible through non-public hosting, allowing our team and select testers to access it for feedback and improvements.
 
 
-**Final Launch (Q4 2024):** The Yoga App was fully completed  with all features and design elements finalized. The app now includes a polished user interface, seamless video integration, and robust progress tracking. The final product reflects the cumulative input from users, testers, and developers. 
+**Final Launch (Q4 2024):** The Yoga App was fully completed  with all features and design elements finalized. The app now includes a polished user interface, seamless video integration, and robust progress tracking. The final product reflects the cumulative input from users, testers, and developers.In progress for deployment.
 
 
 
