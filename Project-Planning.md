@@ -22,8 +22,8 @@ This Gantt chart outlines the timeline and task dependencies for a project focus
    - Frontend and backend development including user interface components like navigation, authentication, and content management extend from March through to the end of the project timeline. 
    - Notable features include video generation, pose saving, and session management.
 
-6. **Testing (Jul 2024 - Sep 2024)**:
-   - Various testing phases including interface, unit, and integration testing start in July and end in September.
+6. **Testing (Jul 2024 - Aug 2024)**:
+   - Various testing phases including interface, unit, and integration testing start in July and end in August.
 
-7. **Deployment (Sep 2024)**:
-   - The final deployment of the project is planned for September 2024.
+7. **Deployment (Aug 2024)**:
+   - The final deployment of the project is planned for August 2024.
