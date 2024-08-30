@@ -229,4 +229,4 @@ Laura (Supervisor)
 
 ![image](https://github.com/user-attachments/assets/102198e8-784c-4495-ab6a-7b73c176e710)
 
-<a href="https://docs.google.com/document/d/1pIfmBSV4eg9mRMVHKbB0--9K2Fy9dmjbf-V_SknXS4o/edit">Group Google Doc note</a>
+<a href="https://docs.google.com/document/d/1pIfmBSV4eg9mRMVHKbB0--9K2Fy9dmjbf-V_SknXS4o/edit">Group Google Doc notes</a>
