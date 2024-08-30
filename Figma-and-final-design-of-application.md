@@ -1,4 +1,7 @@
-### This document provides an overview of the app's development stages, from initial Figma designs to the Beta website, and the final polished product.
+## Application design 
+
+
+* This document provides an overview of the app's development stages, from initial Figma designs to the Beta website, and the final polished product.
 
 ## Development Timeline
 
@@ -67,6 +70,38 @@ During development, we encountered several challenges, particularly in ensuring 
 
 **Initial Designs in Figma:** Early wireframes and design mockups showcasing the initial concept:
 
+
+<img width="885" alt="Screenshot 2024-08-30 at 19 36 48" src="https://github.com/user-attachments/assets/070086de-3e19-4662-a650-695d6bce11ed">
+
+
+<img width="416" alt="Screenshot 2024-08-30 at 19 36 25" src="https://github.com/user-attachments/assets/95ec4a95-367f-4105-a0df-2bee8d232fd0">
+
+
+
+<img width="525" alt="Screenshot 2024-08-30 at 19 35 37" src="https://github.com/user-attachments/assets/fe7b9b33-b279-4d35-9120-5b46d4388a37">
+
+
+
+<img width="429" alt="Screenshot 2024-08-30 at 19 34 59" src="https://github.com/user-attachments/assets/1cf9b194-f53f-4f90-8ca8-b70d300c9069">
+
+
+<img width="612" alt="Screenshot 2024-08-30 at 19 33 54" src="https://github.com/user-attachments/assets/8f3793e2-e792-40f6-87ff-28d0d9db10da">
+
+
+
+
+<img width="632" alt="Screenshot 2024-08-30 at 19 33 31" src="https://github.com/user-attachments/assets/79848a19-37dd-4d3d-a26c-8deb8dfcbe52">
+
+
+
+
+
+
+
+
+
+
+
 ## Beta Website
 
 **Early Development Stages**
@@ -90,6 +125,23 @@ During development, we encountered several challenges, particularly in ensuring 
 * These early versions of the website were crucial in testing the app's functionality and gathering user feedback for further improvements.
 
 **Development Stage Screenshots:**
+
+
+
+<img width="1440" alt="Screenshot 2024-08-30 at 20 05 09" src="https://github.com/user-attachments/assets/5796f62e-3345-4d75-88bf-844bea0da3eb">
+
+
+<img width="1440" alt="Screenshot 2024-08-30 at 20 04 59" src="https://github.com/user-attachments/assets/80e59531-544a-4c51-acda-65936804df2a">
+
+
+
+<img width="1440" alt="Screenshot 2024-08-30 at 20 04 19" src="https://github.com/user-attachments/assets/a50b40b0-e991-4edf-bced-0f8f013268d6">
+
+
+<img width="1440" alt="Screenshot 2024-08-30 at 20 03 56" src="https://github.com/user-attachments/assets/94d5a56b-5b03-4415-a6bb-1373b171ef15">
+
+
+
 
 
 
@@ -129,45 +181,6 @@ The session generation page was refined to offer a smoother experience, allowing
 **The final design ensured that all key features were easily accessible, with clear guidance for new users.**
 **These final designs mark the culmination of months of development, testing, and user feedback, resulting in a Yoga App that is both functional and visually appealing.**
 
-
-**User Involvement**
-
-We plan to involve our user community in future updates by regularly seeking feedback and suggestions. Users will be able to participate in beta testing for upcoming features and provide input through surveys and direct feedback options within the app.
-
-**Summary**
-
-The Yoga App has undergone significant development from its initial Figma designs through various production stages to its final polished version. Each stage of development has been carefully documented, with a focus on maintaining the app's core functionality while refining the user experience. The final product is a testament to the power of iterative design and development, offering users a comprehensive and user-friendly tool for enhancing their yoga practice.
-
-<img width="1439" alt="Screenshot 2024-08-30 at 20 05 55" src="https://github.com/user-attachments/assets/c05595c5-e930-4d21-8001-c9fa09f3704b">
-
-<img width="1440" alt="Screenshot 2024-08-30 at 20 05 44" src="https://github.com/user-attachments/assets/10c80e49-e421-479d-b54d-992fc28bb407">
-
-
-<img width="1433" alt="Screenshot 2024-08-30 at 20 05 18" src="https://github.com/user-attachments/assets/aaf4175b-3f21-40c8-a951-c2ad9aae21e9">
-
-
-<img width="1440" alt="Screenshot 2024-08-30 at 20 05 09" src="https://github.com/user-attachments/assets/5796f62e-3345-4d75-88bf-844bea0da3eb">
-
-
-<img width="1440" alt="Screenshot 2024-08-30 at 20 04 59" src="https://github.com/user-attachments/assets/80e59531-544a-4c51-acda-65936804df2a">
-
-
-
-<img width="1440" alt="Screenshot 2024-08-30 at 20 04 59" src="https://github.com/user-attachments/assets/644ba690-a690-4813-9a04-ee9d4dcca3ff">
-
-
-
-
-<img width="1431" alt="Screenshot 2024-08-30 at 20 04 45" src="https://github.com/user-attachments/assets/a1e24a7a-bfc4-41ab-afef-2b7ba3e90ac1">
-
-
-<img width="1440" alt="Screenshot 2024-08-30 at 20 04 19" src="https://github.com/user-attachments/assets/a50b40b0-e991-4edf-bced-0f8f013268d6">
-
-
-<img width="1440" alt="Screenshot 2024-08-30 at 20 03 56" src="https://github.com/user-attachments/assets/94d5a56b-5b03-4415-a6bb-1373b171ef15">
-
-
-<img width="1440" alt="Screenshot 2024-08-30 at 19 57 28" src="https://github.com/user-attachments/assets/05b2341f-9cc6-460d-9de9-a4b58a380ade">
 
 
 
@@ -239,65 +252,17 @@ The Yoga App has undergone significant development from its initial Figma design
 
 <img width="1440" alt="Screenshot 2024-08-30 at 19 47 11" src="https://github.com/user-attachments/assets/7428799e-5ccf-4a3c-aae3-5057335144ac">
 
+<img width="1439" alt="Screenshot 2024-08-30 at 20 05 55" src="https://github.com/user-attachments/assets/c05595c5-e930-4d21-8001-c9fa09f3704b">
 
-<img width="1220" alt="Screenshot 2024-08-30 at 19 41 25" src="https://github.com/user-attachments/assets/9a463b8d-81bb-4322-ba38-584183eafb38">
+<img width="1440" alt="Screenshot 2024-08-30 at 20 05 44" src="https://github.com/user-attachments/assets/10c80e49-e421-479d-b54d-992fc28bb407">
 
+**User Involvement**
 
+We plan to involve our user community in future updates by regularly seeking feedback and suggestions. Users will be able to participate in beta testing for upcoming features and provide input through surveys and direct feedback options within the app.
 
+**Summary**
 
-<img width="1209" alt="Screenshot 2024-08-30 at 19 41 12" src="https://github.com/user-attachments/assets/26ddb3a9-ce64-4dc7-b9d8-986620895a05">
-
-
-<img width="1152" alt="Screenshot 2024-08-30 at 19 41 01" src="https://github.com/user-attachments/assets/99b92db3-df45-4fa5-a326-487d912930bb">
-
-
-<img width="1221" alt="Screenshot 2024-08-30 at 19 40 11" src="https://github.com/user-attachments/assets/6e91c98a-0df7-4fc4-9824-93434ed8de3d">
-
-
-
-<img width="1240" alt="Screenshot 2024-08-30 at 19 40 00" src="https://github.com/user-attachments/assets/2c1b33f3-3f28-4039-af49-97811da14e01">
-
-
-<img width="1233" alt="Screenshot 2024-08-30 at 19 39 32" src="https://github.com/user-attachments/assets/f40713dd-ada8-4fc3-bcdd-b75c039ce067">
-
-
-<img width="1381" alt="Screenshot 2024-08-30 at 19 38 35" src="https://github.com/user-attachments/assets/cbc8df1b-9dc1-4d7a-b724-4fb5a5933e96">
-
-
-<img width="801" alt="Screenshot 2024-08-30 at 19 37 02" src="https://github.com/user-attachments/assets/0354c544-e3c0-4d92-8281-4dbd23e089b0">
-
-
-<img width="885" alt="Screenshot 2024-08-30 at 19 36 48" src="https://github.com/user-attachments/assets/070086de-3e19-4662-a650-695d6bce11ed">
-
-
-<img width="416" alt="Screenshot 2024-08-30 at 19 36 25" src="https://github.com/user-attachments/assets/95ec4a95-367f-4105-a0df-2bee8d232fd0">
-
-
-
-<img width="525" alt="Screenshot 2024-08-30 at 19 35 37" src="https://github.com/user-attachments/assets/fe7b9b33-b279-4d35-9120-5b46d4388a37">
-
-
-
-<img width="429" alt="Screenshot 2024-08-30 at 19 34 59" src="https://github.com/user-attachments/assets/1cf9b194-f53f-4f90-8ca8-b70d300c9069">
-
-
-<img width="612" alt="Screenshot 2024-08-30 at 19 33 54" src="https://github.com/user-attachments/assets/8f3793e2-e792-40f6-87ff-28d0d9db10da">
-
-
-
-
-<img width="632" alt="Screenshot 2024-08-30 at 19 33 31" src="https://github.com/user-attachments/assets/79848a19-37dd-4d3d-a26c-8deb8dfcbe52">
-
-
-
-
-
-
-
-
-
-
-
+The Yoga App has undergone significant development from its initial Figma designs through various production stages to its final polished version. Each stage of development has been carefully documented, with a focus on maintaining the app's core functionality while refining the user experience. The final product is a testament to the power of iterative design and development, offering users a comprehensive and user-friendly tool for enhancing their yoga practice.
 
 
 
