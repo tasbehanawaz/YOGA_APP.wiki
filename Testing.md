@@ -179,6 +179,9 @@ Tester Feedback:
 Issue Resolved: [Yes/No]
 Date: [Insert Date]
  
+
+
+
 Scenario 9: Generating Yoga Videos
 * Test Case ID: TC05
 * Test Steps:
@@ -194,7 +197,9 @@ Tester Feedback:
 * What They Could Do: "I could easily find my previously watched videos in the history sidebar, which was very convenient."
  
 Issue Status: Suggestion
+
 Issue Resolved: [Yes/No]
+
 Date: [Insert Date]
 
 
