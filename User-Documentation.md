@@ -1,5 +1,97 @@
-Yoga_App User Guide
-Welcome to the Yoga_App User Guide! This guide will walk you through the key features of the app, ensuring you can make the most of your yoga practice. Whether you're a guest trying out the app for the first time, or a registered user with full access, this guide covers everything you need to know.
+
+
+### Welcome to the Yoga_App User Guide! 
+
+
+## Installation Guide for Yoga App
+
+This guide will walk you through the steps required to set up the project on your local machine, including both the frontend and backend components. Follow the instructions carefully to ensure a smooth installation.
+
+## 1. Clone the Repository
+
+The first step is to clone the project repository to your local machine. Open your terminal and run the following command:
+
+### Steps:
+**Open your terminal** and run the following command:
+
+git clone https://github.com/your-username/Yoga_App.git
+
+* Navigate to the Yoga_App directory:
+
+ cd Yoga_App
+
+## 2. Setting Up the Frontend
+
+The frontend of the Yoga App is built using modern web technologies like React.js. To get the frontend up and running, you need to install the necessary dependencies and start the development server.
+
+### Steps:
+
+1. Navigate to the frontend directory:
+
+cd frontend/
+
+* This directory contains all the files and dependencies needed for the frontend part of the application.
+
+2. ### Install the dependencies:
+
+* Before running the frontend, you need to install the required packages. Run the following command:
+
+ npm install
+
+* This command will read the **package.json** file and install all the dependencies listed in it. This may take a few minutes depending on your internet connection.
+
+3. ### Start the development server:
+
+* After the installation is complete, you can start the frontend server by running:
+
+ npm run dev
+
+* This command will start a development server, usually on **'http://localhost:3000'**, where you can view the frontend of the Yoga App.
+
+
+## 3. Setting Up the Backend
+
+The backend of the Yoga App is powered by PHP. It handles the server-side logic and provides the necessary APIs for the frontend.
+
+### Steps:
+
+1.  Navigate back to the root directory:
+
+* If you are still in the '**frontend**' directory, navigate back to the root directory where the backend files are located:
+
+2. ### Start the PHP built-in server:
+
+* To run the backend, use PHP's built-in server. Run the following command:
+
+php -S localhost:8001 -t backend
+
+* Here's what this command does:
+
+* **'php -S localhost:8001'** : Starts a PHP server on **'localhost'** (your local machine) and listens on port **'8001'**.
+
+* **'-t backend'**: Specifies the directory where the backend files are located.
+
+## 4. Accessing the Application
+
+Now that both the frontend and backend are running, you can access the Yoga App in your web browser.
+
+* Frontend: Open your browser and navigate to **'http://localhost:3000'**.
+
+* Backend: The backend API can be accessed at **'http://localhost:8001'**.
+
+Make sure that both the frontend and backend servers are running simultaneously to ensure the app functions correctly.
+
+## 5. Additional Guide 
+
+* If you encounter any issues with ports (e.g., the port is already in use), you can change the port numbers in the commands to something else (e.g., **'localhost:3001'** for the frontend and **'localhost:8002'** for the backend).
+
+* Ensure that you have Node.js and PHP installed on your system. The required version of Node.js can typically be found in the **'package.json' ** file under **'engines'**.
+
+
+## User App Guide 
+
+
+This guide will walk you through the key features of the app, ensuring you can make the most of your yoga practice. Whether you're a guest trying out the app for the first time, or a registered user with full access, this guide covers everything you need to know.
 
 
 ## 1. Getting Started
@@ -134,11 +226,12 @@ Creating a custom yoga sequence allows you to tailor a yoga session to your pers
 
 * Logged-in users can also save a sequence after filtering.
 
-Conclusion
-Yoga_App offers a comprehensive platform for both guest and registered users. Guests can try the basic features, like generating yoga sequences, while registered users can access the full suite of features, including saving poses, tracking progress, and generating video sequences. For further assistance, please visit the FAQ or contact support through the Profile section.
+Yoga_App offers a comprehensive platform for both guest and registered users. Guests can try the basic features, like generating yoga sequences, while registered users can access the full suite of features, including saving poses, tracking progress, and generating video sequences. 
 
-This user guide provides clear instructions for both guest and logged-in users, helping them navigate the app and utilize its full range of features.
 
+## Conclusion 
+
+This user guide offers clear and detailed instructions for both the installation process and a comprehensive app walkthrough, enabling users to effectively navigate the app and make full use of its features.
 
 
 
