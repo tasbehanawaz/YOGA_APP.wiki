@@ -17,27 +17,11 @@ The first step is to clone the project repository to your local machine. Open yo
 
   git clone https://github.com/tasbehanawaz/YOGA_APP.git
 
-* **Package required to run the application**
-
-  node modules - by doing "npm install"
-
-  VITE to run the frontend application - by doing npm install --save-dev vite (must be installed inside the frontend directory)
 
 * ### Navigate to the Yoga_App directory:
 
   cd Yoga_App
 
-* **Open the terminal** and run the following command to start the backend server:
-
- php -S localhost:8001 -t backend  
-
-* **Open the new terminal** and Navigate using the following command:
-
-  cd frontend
-
-  npm run dev
-
-Follow the provided link. The frontend application runs at http://localhost:5173/. Backend runs at localhost:8001
 
 ## 2. Setting Up the Frontend
 
@@ -65,7 +49,7 @@ The frontend of the Yoga App is built using modern web technologies like React.j
 
  npm run dev
 
-* This command will start a development server, usually on **'http://localhost:3000'**, where you can view the frontend of the Yoga App.
+* This command will start a development server, usually on **'http://localhost:5173'**, where you can view the frontend of the Yoga App.
 
 
 ## 3. Setting Up the Backend
@@ -94,7 +78,7 @@ php -S localhost:8001 -t backend
 
 Now that both the frontend and backend are running, you can access the Yoga App in your web browser.
 
-* Frontend: Open your browser and navigate to **'http://localhost:3000'**.
+* Frontend: Open your browser and navigate to **'http://localhost:5173'**.
 
 * Backend: The backend API can be accessed at **'http://localhost:8001'**.
 
