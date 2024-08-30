@@ -42,7 +42,7 @@ During development, we encountered several challenges, particularly in ensuring 
 
 
 
-### Figma Designs
+## Figma Designs
 
 ### Initial Concepts
 
