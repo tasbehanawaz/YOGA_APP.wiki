@@ -7,6 +7,7 @@
 
 This guide will walk you through the steps required to set up the project on your local machine, including both the frontend and backend components. Follow the instructions carefully to ensure a smooth installation.
 
+
 ## 1. Clone the Repository
 
 The first step is to clone the project repository to your local machine. Open your terminal and run the following command:
