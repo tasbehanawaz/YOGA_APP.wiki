@@ -58,6 +58,7 @@ The backend architecture diagram outlines the structure and workflow of a Yoga a
 
 ## Frontend Architecture
 
+
 Frontend Architecture Overview:
 The frontend is the user-facing part of the Yoga App. It is built using React, managing user interactions such as browsing yoga poses, creating sequences, saving preferences, and viewing progress. The frontend communicates with the backend (via API requests) and external services (e.g., for authentication or video streaming). It handles state management, user authentication, and rendering the UI based on data fetched from the backend.
 
@@ -86,7 +87,7 @@ graph TD;
 Components Breakdown:
 
 1. User Interaction:
-User Interaction: Users interact with the UI by performing actions like selecting poses, saving sequences, generating yoga videos, or viewing their profile. These interactions initiate API requests to the backend.
+User Interaction: Users interact with the UI by performing actions like selecting poses, saving sequences, generating yoga videos, practicing yoga poses timed or viewing their profile etc. These interactions initiate API requests to the backend.
 
 2. Frontend (React):
 React App: The React frontend is responsible for rendering the user interface, handling navigation, and managing state. It sends GET or POST requests to the backend depending on the action being performed (e.g., retrieving yoga poses or saving progress).
