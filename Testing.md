@@ -44,7 +44,7 @@ Issue Classification: Critical
 * Date: [Insert Date]
 
 
-Scenario 2: Accessing Full Features as a Logged-In User
+## Scenario 2: Accessing Full Features as a Logged-In User
 * Test Case ID: TC02
 * Test Steps:
     1. Log in with a registered account.
@@ -68,7 +68,7 @@ Tester Feedback:
 * Date: [Insert Date]
  
 
-Scenario 4: Saving Favorite Yoga Poses
+## Scenario 4: Saving Favorite Yoga Poses
 * Test Case ID: TC04
 * Test Steps:
     1. Navigate to the Categories section.
@@ -86,7 +86,7 @@ Tester Feedback:
 * Date: [Insert Date]
  
 
-Test Scenario 5: Viewing Yoga Pose Details
+## Test Scenario 5: Viewing Yoga Pose Details
 * Test Case ID: BS12
 * Objective: To ensure that users can view detailed information about a specific yoga pose.
 * Test Steps:
@@ -114,7 +114,7 @@ Tester Feedback:
 * Date: [Insert Date]
 
 
-Test Scenario 6: Filtering Yoga Poses
+## Test Scenario 6: Filtering Yoga Poses
 * Test Case ID: BS08
 * Objective: To verify that users can filter yoga poses by specific criteria.
 * Test Steps:
@@ -134,7 +134,7 @@ Tester Feedback:
 * Date: [Insert Date]
 
 
-Test Scenario 7: Logging In
+## Test Scenario 7: Logging In
 * Test Case ID: BS02
 * Objective: To ensure that an existing user can log in to their account.
 * Test Steps:
@@ -158,7 +158,7 @@ Tester Feedback:
 * What They Couldn’t Do: "There was no 'Remember Me' option, so I had to log in every time I used the app."
 * Suggested Improvements: "Adding a 'Remember Me' option would save time for users who frequently log in."
 
-Scenario 8: Tracking Your Yoga Practice
+## Scenario 8: Tracking Your Yoga Practice
 * Test Case ID: TC06
 * Test Steps:
     1. Log sessions after completing a practice by marking the days in the Profile section ‘Your Yoga Streak’ and ‘Your Yoga Practice’.
@@ -181,8 +181,7 @@ Date: [Insert Date]
  
 
 
-
-Scenario 9: Generating Yoga Videos
+## Scenario 9: Generating Yoga Videos
 * Test Case ID: TC05
 * Test Steps:
     1. Select poses from the Generate section to create a video sequence.
