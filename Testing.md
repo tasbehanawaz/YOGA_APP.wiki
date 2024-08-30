@@ -1,8 +1,38 @@
-### Testing and deployment:
-in the software development lifecycle are absolutely critical, ensuring that the final product meets required standards for functionality, performance, and usability. We utilize Cypress, a robust testing framework, for comprehensive end-to-end testing of modern web applications. This framework is particularly well-suited for React applications built with Vite due to its seamless integration and ease of setup.
+
+
+
+
+
+
+
+
+## User Acceptance Testing (UAT) 
+
+### Overview
+
+User Acceptance Testing (UAT) is the process of verifying that the Yoga_App meets user requirements and works as expected in real-world scenarios. This testing phase ensures that the application is ready for deployment and satisfies the user stories defined during the project planning.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Testing with Cypress and deployment:
+
+In the software development lifecycle are absolutely critical, ensuring that the final product meets required standards for functionality, performance, and usability. We utilize Cypress, a robust testing framework, for comprehensive end-to-end testing of modern web applications. 
+This framework is particularly well-suited for React applications built with Vite due to its seamless integration and ease of setup.
 
 ##### Setting up Cypress 
-a React project built with Vite involves straightforward steps to ensure the testing environment is configured correctly from the start. We install Cypress using npm Cypress on homebrew and initialize it through the command `npx cypress open`, which automatically generates the necessary folder structure and configuration files. 
+A React project built with Vite involves straightforward steps to ensure the testing environment is configured correctly from the start. We install Cypress using npm Cypress on homebrew and initialize it through the command `npx cypress open`, which automatically generates the necessary folder structure and configuration files. 
 Additionally, we customize the configuration file (`cypress.config.js`) to define various settings such as base URLs, timeouts, and environment-specific variables. Integration with specific scripts in the `package.json` file further streamlines the process of launching Cypress.
 
 Cypress provides flexibility in managing different environments, allowing the same tests to be executed across various stages of development. This is accomplished through environment-specific configurations within the `cypress.env.json` file or passing environment variables directly via the command line. This capability ensures that tests remain consistent and reliable, regardless of the environment in which they are executed.
@@ -101,9 +131,9 @@ Jest test suite was used for testing the `Categories` component in a React appli
 <img width="952" alt="Screenshot 2024-08-22 at 11 37 05 PM" src="https://github.com/user-attachments/assets/25127957-a119-4d3e-931a-2a78b9fe0933">
 
 
-### **Backend Testing: PHPUnit**
+## **Backend Testing: PHPUnit**
 
-## **PHPUnit**
+### **PHPUnit**
 - PHPUnit is the most widely used testing framework for PHP. It allows to write and run unit tests, and it's highly integrated with most PHP development environments. It was used to test the PHP backend for the Yoga Application.
 
 ## **Installation:**
