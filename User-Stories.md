@@ -75,7 +75,7 @@ Scenario: Generating a Video Sequence
 - Then the user should see a video displaying the selected "Butterfly" and "Cow" poses with corresponding audio instructions.
 
 
-## User Story 4: Clear and Consistent Navigation
+## User Story 5: Clear and Consistent Navigation
 
 - **As a** user, I want to navigate the app using a clear and consistent navigation menu,
   So that I can easily access different sections of the application.
@@ -95,7 +95,7 @@ Scenario: Generating a Video Sequence
 - Ensure high contrast and readable fonts for accessibility.
 - Test the menu for ease of use and intuitive flow.
 
-## User Story 5: Searching for Yoga Poses by Name
+## User Story 6: Searching for Yoga Poses by Name
 
 - **As a** user, I want to search for yoga poses by name,
   So that I can find specific poses quickly.
@@ -114,7 +114,7 @@ Scenario: Generating a Video Sequence
 - Handle typos and provide suggestions for similar poses.
 
 
-## User Story 6: Learning About the Application and Its Features
+## User Story 7: Learning About the Application and Its Features
 
 - **As a** user, I want to learn about the application and its features on the About page,
   So that I can understand how to use it effectively.
@@ -133,7 +133,7 @@ Scenario: Generating a Video Sequence
 - The page should be visually appealing and easy to read.
 - Provide contact information for support and feedback.
 
-## User Story 7: Generating a Video of Selected Yoga Sequence with Voice Instructions
+## User Story 8: Generating a Video of Selected Yoga Sequence with Voice Instructions
 
 - **As a** user, I want to generate a video of my selected yoga sequence with voice instructions,
   So that I can follow along easily during my practice.
