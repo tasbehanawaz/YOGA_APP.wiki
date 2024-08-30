@@ -1,27 +1,6 @@
 Yoga_App User Guide
 Welcome to the Yoga_App User Guide! This guide will walk you through the key features of the app, ensuring you can make the most of your yoga practice. Whether you're a guest trying out the app for the first time, or a registered user with full access, this guide covers everything you need to know.
 
-Table of Contents
-
-[Getting Started](https://github.com/tasbehanawaz/YOGA_APP/wiki/User-Documentation)
-
-[Exploring the Generate Feature as a Guest](https://github.com/tasbehanawaz/YOGA_APP/wiki/User-Documentation/_edit#exploring-the-generate-feature-as-a-guest)
-
-[Accessing Full Features as a Logged-In User](https://github.com/tasbehanawaz/YOGA_APP/wiki/User-Documentation/_edit#accessing-full-features-as-a-logged-in-user)
-
-[Creating Custom Yoga Sequences](https://github.com/tasbehanawaz/YOGA_APP/wiki/User-Documentation)
-
-[Saving Favorite Yoga Poses](https://github.com/tasbehanawaz/YOGA_APP/wiki/User-Documentation/favorite-yoga-poses)
-
-[Generating Yoga Videos](https://github.com/tasbehanawaz/YOGA_APP/wiki/User-Documentation/_edit#generating-yoga-videos)
-
-[Tracking Your Yoga Practice](https://github.com/tasbehanawaz/YOGA_APP/wiki/User-Documentation/_edit#tracking-your-yoga-practice)
-
-[Searching for Yoga Poses](https://github.com/tasbehanawaz/YOGA_APP/wiki/User-Documentation/_edit#searching-for-yoga-poses)
-
-[Navigation and Accessibility](https://github.com/tasbehanawaz/YOGA_APP/wiki/User-Documentation/_edit#navigation-and-accessibility)
-
-[Filtering Yoga Poses](https://github.com/tasbehanawaz/YOGA_APP/wiki/User-Documentation/_edit#filtering-yoga-poses)
 
 ## 1. Getting Started
 
