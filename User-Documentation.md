@@ -15,11 +15,25 @@ The first step is to clone the project repository to your local machine. Open yo
 
 * **Open your terminal** and run the following command:
 
-git clone https://github.com/tasbehanawaz/YOGA_APP.git
+  git clone https://github.com/tasbehanawaz/YOGA_APP.git
+
+* **Package required to run the application**
+  node modules - by doing "npm install"
+  VITE to run the frontend application - by doing npm install --save-dev vite (must be installed inside the frontend directory)
 
 * ### Navigate to the Yoga_App directory:
 
   cd Yoga_App
+
+* **Open the terminal** and run the following command to start the backend server:
+ php -S localhost:8001 -t backend  
+
+* **Open the new terminal** and Navigate using the following command:
+
+  cd frontend
+  npm run dev
+
+Follow the provided link. The frontend application runs at http://localhost:5173/. Backend runs at localhost:8001
 
 ## 2. Setting Up the Frontend
 
