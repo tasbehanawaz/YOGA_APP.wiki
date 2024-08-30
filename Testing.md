@@ -10,7 +10,7 @@
 
 ### Overview
 
-User Acceptance Testing (UAT) is the process of verifying that the Yoga_App meets user requirements and works as expected in real-world scenarios. This testing phase ensures that the application is ready for deployment and satisfies the user stories defined during the project planning.
+User Acceptance Testing (UAT) is the process of verifying that the Yoga_App meets user requirements and works as expected.This testing phase ensures that the application is ready for deployment.
 
 
 ## Test Scenarios and Results
