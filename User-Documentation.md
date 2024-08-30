@@ -101,7 +101,7 @@ This guide will walk you through the key features of the app, ensuring you can m
 
 When you first visit Yoga_App, you'll land on the Home Page, where you can explore the app's features. Users can try out a limited version of the app before signing up or logging in.
 
-* Guest Users: You can try the Generate feature to create a yoga sequence, but saving sequences and videos requires registration.
+* Guest Users: You can try the Generate feature to create a yoga sequence, but accessing saved sequences and videos requires registration.
 
 * Logged-In Users: Once you log in or sign up, you can unlock full access to saving poses, tracking progress, and more.
 
@@ -109,7 +109,9 @@ Navigation Bar (Visible for all users):
 
 Home
 Categories
-Generate
+sign up
+sign in
+Generate (Logged-in only) (Through button 'generate a sequence' on the Homepage)
 Saved (Logged-in only)
 Profile (Logged-in only)
 
@@ -119,12 +121,13 @@ As a guest user, you can try out the Generate feature on the home page to see ho
 
 ### How It Works:
 
-* Go to the Generate Section: Click on the Generate tab in the navigation bar.
+* On the homepage below the carousel Section: Click on the button 'Generate a Sequence'.
 
-* Select Poses: Browse through the yoga poses provided. You can select a few poses to create a sequence.
+* the button directs to the Generate page
 
+* Select Poses: Browse through the yoga poses provided and the filter options. You can select a few poses to create a sequence or generate a random sequence.
 
-* Try Out the Sequence: After selecting your poses, you can see a preview of your sequence. However, as a guest, you won’t be able to save it.
+* Try Out the Sequence: After selecting your poses, you can view as a video. However, as a guest, you won’t be able to save it.
 
 * Prompt to Sign Up: If you want to save your sequence, a prompt will suggest signing up or logging in to save your work.
 
@@ -162,29 +165,38 @@ Creating a custom yoga sequence allows you to tailor a yoga session to your pers
 * Save a Pose: Click the Save Pose button under any pose to add it to your favorites list.
 
 
-* Access Saved Poses: Go to the Saved tab in the navigation bar to view all your saved poses.
+* Access Saved Poses: Go to the Saved tab in the navigation bar to view all your saved poses or in your profile page where you can search through poses with the search bar.
 
 ## 6. Generating Yoga Videos
 
-* Logged-in users can generate video sequences from their selected poses. This feature allows you to follow along with the sequence using video and audio instructions.
+* Logged-in users can generate video sequences from their selected poses or random selection generation . This feature allows you to follow along with the sequence using video and audio instructions.
 
 ### Steps to Generate a Video:
 * Select Poses: Go to the Generate section and choose poses for your video sequence.
 
 * Generate the Video: Once you’ve selected your poses, click Generate Video.
 
+                                        or 
+
+* You can click generate random session button for a random sequence or pick some filter options then select 'Generate filtered random session' Button.
 
 * Play and Save: Logged-in users can save the video for future use or play it directly from the app.
 
+* Users can view video history on the right side of the page in a sidebar and 'view all' button navigates to a page to see all videos played in the past , where you can click to view again.
+
 ## 7. Tracking Your Yoga Practice
 
-* Yoga_App helps you stay consistent and motivated by tracking your yoga sessions.
+* Yoga_App helps you stay consistent and motivated by tracking your yoga sessions and practice sessions.
 
 ### Steps to Track Your Progress:
 
-* Log Sessions: After completing a session, log your progress in the Profile section.
+* Log Sessions: After completing a session: 
 
-* View Your Stats: Navigate to your Profile to view your activity history, including the number of sessions completed, time spent, and poses practiced.
+* Log your progress in the Profile section by clicking the days you engaged with the app in .
+
+* Poses attempted during a session in the Your Yoga practice accessed through the profile page (Button 'Start a New Session)
+
+* Your Yoga stats: Navigate to your Profile to view your activity history, including the number of sessions completed, time spent, and poses practiced.
 
 
 ## 8. Searching for Yoga Poses
@@ -192,9 +204,10 @@ Creating a custom yoga sequence allows you to tailor a yoga session to your pers
 * Searching for specific poses by name is easy with Yoga_App’s search functionality.
 
 ### Steps to Search for Poses:
+
 * Go to Categories: Navigate to the Categories page from the navigation bar.
 
-* Use the Search Bar: Enter the name of the pose you’re looking for in the search bar. Suggestions will appear as you type.
+* Use the Search Bar: Enter the name of the pose you’re looking for in the search bar.
 
 
 ## 9. Navigation and Accessibility
@@ -203,9 +216,11 @@ Creating a custom yoga sequence allows you to tailor a yoga session to your pers
 
 ### Key Features:
 
-* Navigation Bar: Access to key sections of the app is always available at the top of the screen, including Home, Categories, Generate, Saved (logged-in users), and Profile (logged-in users).
+* Navigation Bar: Access to key sections of the app is always available at the top of the screen, including Home, Categories, Generate, Saved (logged-in users), and Profile (logged-in users).Our About Us and Blog page is at the bottom in the footer (Available to All).
 
-* Accessibility: The app supports keyboard navigation and is designed with high-contrast text for easy readability.
+* Accessibility: The app supports keyboard navigation and easy text readability through the bright colours ,black text.
+
+* Hearing impaired users can follow along with the poses cards visible being a reasonable size and the poses details at the bottom of the card.
 
 ## 10. Filtering Yoga Poses
 
@@ -213,7 +228,7 @@ Creating a custom yoga sequence allows you to tailor a yoga session to your pers
 
 ### Steps to Filter Poses:
 
-* Go to the Generate Page: Click on Generate from the navigation bar.
+* Go to the Generate Page: Default all poses are on screen.
 
 ### Use the Filter Options: On the right-hand side, you’ll see filter options for:
 
@@ -227,9 +242,9 @@ Creating a custom yoga sequence allows you to tailor a yoga session to your pers
 
 * Select the desired filters and click Apply Filters to see the filtered poses. 
 
-* Logged-in users can also save a sequence after filtering.
+* All applied options are seen on the left side of the page.
 
-Yoga_App offers a comprehensive platform for both guest and registered users. Guests can try the basic features, like generating yoga sequences, while registered users can access the full suite of features, including saving poses, tracking progress, and generating video sequences. 
+Yoga_App offers a comprehensive platform for both guest and registered users. Guests can try the basic features, like generating yoga sequences, while registered users can access the full suite of features, including saved poses, tracking progress, and generating video sequences. 
 
 
 ## Conclusion 
