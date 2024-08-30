@@ -12,13 +12,14 @@ This guide will walk you through the steps required to set up the project on you
 The first step is to clone the project repository to your local machine. Open your terminal and run the following command:
 
 ### Steps:
-**Open your terminal** and run the following command:
 
-git clone https://github.com/your-username/Yoga_App.git
+* **Open your terminal** and run the following command:
 
-* Navigate to the Yoga_App directory:
+git clone https://github.com/tasbehanawaz/YOGA_APP.git
 
- cd Yoga_App
+* ### Navigate to the Yoga_App directory:
+
+  cd Yoga_App
 
 ## 2. Setting Up the Frontend
 
@@ -26,9 +27,9 @@ The frontend of the Yoga App is built using modern web technologies like React.j
 
 ### Steps:
 
-1. Navigate to the frontend directory:
+1. ### Navigate to the frontend directory:
 
-cd frontend/
+  cd frontend/
 
 * This directory contains all the files and dependencies needed for the frontend part of the application.
 
