@@ -10,12 +10,12 @@ https://www.figma.com/design/9HzH3eTgyTRjohmbPQJvKO/Yoga-Wireframes?node-id=0-1&
 
 ### Project Milestones
 
-**Initial Concept and Design (Q1 2024):** The project began with the design of the Yoga App on Figma. During this phase, the initial user interface (UI) and user experience (UX) were mapped out, resulting in detailed wireframes and mockups. This foundational stage set the tone for the app's user-centric design. 
+**Initial Concept and Design (Q1 2024 February - March):** The project began with the design of the Yoga App on Figma. During this phase, the initial user interface (UI) and user experience (UX) were mapped out, resulting in detailed wireframes and mockups. This foundational stage set the tone for the app's user-centric design. 
 
-**Beta Release (Q2 2024):** Following the Figma designs, the beta version of the Yoga App was developed and made available for internal testing. During this phase, the primary focus was on ensuring the core functionalities and logic were working as intended. While the design at this stage did not meet the visual standards we had set, it was a necessary step to prioritize the app's functionality. The app was not publicly launched but was accessible through non-public hosting, allowing our team and select testers to access it for feedback and improvements.
+**Beta Release (Q2 2024 April - June):** Following the Figma designs, the beta version of the Yoga App was developed and made available for internal testing. During this phase, the primary focus was on ensuring the core functionalities and logic were working as intended. While the design at this stage did not meet the visual standards we had set, it was a necessary step to prioritize the app's functionality. The app was not publicly launched but was accessible through non-public hosting, allowing our team and select testers to access it for feedback and improvements.
 
 
-**Final Launch (Q4 2024):** The Yoga App was fully completed  with all features and design elements finalized. The app now includes a polished user interface, seamless video integration, and robust progress tracking. The final product reflects the cumulative input from users, testers, and developers.In progress for deployment.
+**Final Launch (Q4 2024 June - August):** The Yoga App was fully completed  with all features and design elements finalized. The app now includes a polished user interface, seamless video integration, and robust progress tracking. The final product reflects the cumulative input from users, testers, and developers.In progress for deployment.
 
 
 
