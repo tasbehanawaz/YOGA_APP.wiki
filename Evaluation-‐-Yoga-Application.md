@@ -15,5 +15,5 @@ Several challenges were also faced like the time constraints to build the applic
 
 We encountered a challenge during deployment. There were errors in the code, and it was only working on one person's laptop while the rest had issues seeing the changes. Due to time constraints, we had to drop certain features that might affect the overall code.
 
-### **Conclusion:
+### **Conclusion**:
 Overall, the project was challenging because most of the libraries and frameworks were new to us. However, it was fun working as a team and learning from each other's skills to create this application. We believe there is room for improvement and additional features to be implemented in the future, but overall, it was enjoyable developing the application.
